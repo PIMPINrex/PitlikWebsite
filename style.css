@@ -246,7 +246,6 @@ nav {
 
 .contact-links a {
     color: var(--primary);
-    text-align: center;
     text-decoration: none;
     font-weight: 600;
 }
