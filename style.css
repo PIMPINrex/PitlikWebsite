@@ -155,7 +155,11 @@ nav {
 ========================================== */
 
 .section {
-    padding: 100px 0;
+    min-height: 100vh;
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .section h2 {
@@ -287,4 +291,54 @@ footer {
         width: 180px;
         height: 180px;
     }
+
+   /* ==========================================
+   FULL PAGE SECTION SCROLLING
+========================================== */
+
+   html {
+       scroll-behavior: smooth;
+       scroll-snap-type: y mandatory;
+   }
+   
+   section {
+       min-height: 100vh;
+       scroll-snap-align: start;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+   }
+   
+   /* Offset for sticky header */
+   section {
+       scroll-margin-top: 80px;
+   }
+   
+   /* Keep hero full page */
+   .hero {
+       min-height: 100vh;
+   }
+   
+   /* Make footer normal */
+   footer {
+       scroll-snap-align: none;
+   }
+
+   /* ==========================================
+   SECTION FADE-IN ANIMATION
+========================================== */
+
+   .section,
+   .hero {
+       opacity: 0;
+       transform: translateY(30px);
+       animation: fadeInSection 0.8s ease forwards;
+   }
+   
+   @keyframes fadeInSection {
+       to {
+           opacity: 1;
+           transform: translateY(0);
+       }
+   }
 }
