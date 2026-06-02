@@ -366,3 +366,57 @@ footer {
         width: 220px;
     }
 }
+
+/* ==========================================
+   Professional Experience
+========================================== */
+
+.experience-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.experience-header h3 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.experience-header h4 {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.experience-date {
+    background: rgba(132,204,22,.15);
+    color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.experience-summary {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.experience-highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 15px;
+}
+
+.highlight {
+    background: rgba(132,204,22,.08);
+    border-left: 4px solid var(--primary);
+    padding: 15px;
+    border-radius: 8px;
+}
