@@ -261,6 +261,29 @@ footer {
 }
 
 /* ==========================================
+   Subtle Hover Effects
+========================================== */
+
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.btn-primary,
+.btn-secondary {
+    transition: transform 0.25s ease;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-3px);
+}
+
+/* ==========================================
    MOBILE RESPONSIVE STYLES
 ========================================== */
 
