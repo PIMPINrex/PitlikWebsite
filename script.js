@@ -63,18 +63,25 @@ themeToggle.addEventListener("click", () => {
             : "🌙"; // Show moon icon in light mode
 });
 
+/* ==========================================
+   REVEAL SECTIONS ON SCROLL
+========================================== */
+
 const reveals = document.querySelectorAll(".reveal");
 
-function revealSections() {
-    reveals.forEach((section) => {
-        const sectionTop = section.getBoundingClientRect().top;
-        const windowHeight = window.innerHeight;
+const revealObserver = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+            }
+        });
+    },
+    {
+        threshold: 0.25
+    }
+);
 
-        if (sectionTop < windowHeight - 100) {
-            section.classList.add("active");
-        }
-    });
-}
-
-window.addEventListener("scroll", revealSections);
-window.addEventListener("load", revealSections);
+reveals.forEach((section) => {
+    revealObserver.observe(section);
+});
