@@ -2,39 +2,63 @@
    DARK MODE TOGGLE
 ========================================== */
 
+// Get the dark mode toggle button
 const themeToggle = document.getElementById("themeToggle");
 
-if (themeToggle) {
-    const savedTheme = localStorage.getItem("theme");
+/* ==========================================
+   LOAD SAVED THEME OR SYSTEM PREFERENCE
+========================================== */
 
-    if (savedTheme) {
-        document.body.classList.toggle("dark", savedTheme === "dark");
-    } else {
-        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+const savedTheme = localStorage.getItem("theme");
 
-        if (prefersDark.matches) {
-            document.body.classList.add("dark");
-        }
+if (savedTheme) {
+
+    // Use saved preference
+    document.body.classList.toggle("dark", savedTheme === "dark");
+
+} else {
+
+    // First visit - use system preference
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+    if (prefersDark.matches) {
+        document.body.classList.add("dark");
     }
+}
+
+/* ==========================================
+   SET INITIAL ICON
+========================================== */
+
+themeToggle.textContent =
+    document.body.classList.contains("dark")
+        ? "☀️"
+        : "🌙";
+
+/* ==========================================
+   TOGGLE DARK/LIGHT MODE
+========================================== */
+
+themeToggle.addEventListener("click", () => {
+
+    // Toggle dark mode
+    document.body.classList.toggle("dark");
+
+    // Determine current theme
+    const currentTheme =
+        document.body.classList.contains("dark")
+            ? "dark"
+            : "light";
+
+    // Save preference
+    localStorage.setItem("theme", currentTheme);
+
+    /* ==========================================
+       UPDATE TOGGLE ICON
+    ========================================== */
 
     themeToggle.textContent =
-        document.body.classList.contains("dark")
-            ? "☀️"
-            : "🌙";
-
-    themeToggle.addEventListener("click", () => {
-        document.body.classList.toggle("dark");
-
-        const currentTheme =
-            document.body.classList.contains("dark")
-                ? "dark"
-                : "light";
-
-        localStorage.setItem("theme", currentTheme);
-
-        themeToggle.textContent =
-            currentTheme === "dark"
-                ? "☀️"
-                : "🌙";
-    });
-}
+        currentTheme === "dark"
+            ? "☀️" // Show sun icon in dark mode
+            : "🌙"; // Show moon icon in light mode
+});
