@@ -339,4 +339,15 @@ footer {
        transform: scale(1.05);
        background: rgba(132, 204, 22, 0.15);
    }
+
+   .reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
 }
