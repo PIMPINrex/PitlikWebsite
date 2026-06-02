@@ -340,10 +340,10 @@ footer {
        background: rgba(132, 204, 22, 0.15);
    }
 
-   .reveal {
+.reveal {
     opacity: 0;
     transform: translateY(35px);
-    transition: all 0.7s ease;
+    transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 .reveal.active {
