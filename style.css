@@ -292,53 +292,51 @@ footer {
         height: 180px;
     }
 
-   /* ==========================================
-   FULL PAGE SECTION SCROLLING
-========================================== */
+   /* HERO LOAD ANIMATION */
+.hero-content {
+    animation: slideUp 0.9s ease forwards;
+}
 
-   html {
-       scroll-behavior: smooth;
-       scroll-snap-type: y mandatory;
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
    }
    
-   section {
-       min-height: 100vh;
-       scroll-snap-align: start;
-       display: flex;
-       flex-direction: column;
-       justify-content: center;
+   /* CARD HOVER ANIMATION */
+   .card {
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
    }
    
-   /* Offset for sticky header */
-   section {
-       scroll-margin-top: 80px;
+   .card:hover {
+       transform: translateY(-8px);
+       box-shadow: 0 15px 35px rgba(0,0,0,0.12);
    }
    
-   /* Keep hero full page */
-   .hero {
-       min-height: 100vh;
+   /* BUTTON HOVER ANIMATION */
+   .btn-primary,
+   .btn-secondary {
+       transition: transform 0.25s ease, box-shadow 0.25s ease;
    }
    
-   /* Make footer normal */
-   footer {
-       scroll-snap-align: none;
-   }
-
-   /* ==========================================
-   SECTION FADE-IN ANIMATION
-========================================== */
-
-   .section,
-   .hero {
-       opacity: 0;
-       transform: translateY(30px);
-       animation: fadeInSection 0.8s ease forwards;
+   .btn-primary:hover,
+   .btn-secondary:hover {
+       transform: translateY(-3px);
+       box-shadow: 0 10px 25px rgba(132, 204, 22, 0.35);
    }
    
-   @keyframes fadeInSection {
-       to {
-           opacity: 1;
-           transform: translateY(0);
-       }
+   /* SKILL TAG HOVER */
+   .skills-grid span {
+       transition: transform 0.25s ease, background 0.25s ease;
+   }
+   
+   .skills-grid span:hover {
+       transform: scale(1.05);
+       background: rgba(132, 204, 22, 0.15);
    }
 }
