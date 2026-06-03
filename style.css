@@ -545,3 +545,23 @@ footer {
     margin-bottom: 20px;
     line-height: 1.7;
 }
+
+.linkedin-posts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.linkedin-post {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 15px;
+}
+
+.linkedin-post iframe {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+}
