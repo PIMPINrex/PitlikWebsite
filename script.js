@@ -62,3 +62,14 @@ themeToggle.addEventListener("click", () => {
             ? "☀️" // Show sun icon in dark mode
             : "🌙"; // Show moon icon in light mode
 });
+
+/* ==========================================
+       Mobile Icon Menu Toggle
+    ========================================== */
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
