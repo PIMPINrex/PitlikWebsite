@@ -234,6 +234,17 @@ nav {
     overflow: hidden;
 }
 
+.hero > .container {
+    position: relative;
+
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    z-index: 2;
+}
+
 .hero::before {
     content: "";
 
@@ -1818,30 +1829,42 @@ footer {
 .portfolio-hero {
     position: relative;
 
-    min-height: 70vh;
+    min-height: calc(85vh - 72px);
 
     display: flex;
     align-items: center;
 
+    padding: 80px 0;
+
     overflow: hidden;
 }
 
+/* Keep actual content constrained */
+.portfolio-hero > .container {
+    position: relative;
+
+    z-index: 2;
+}
+
+/* Decorative Background */
 .portfolio-hero::after {
     content: "";
 
     position: absolute;
 
-    right: -120px;
-    top: 70px;
+    width: 500px;
+    height: 500px;
 
-    width: 380px;
-    height: 380px;
+    right: -150px;
+    top: 60px;
 
     background: rgba(132, 204, 22, 0.08);
 
     border-radius: 50%;
 
-    z-index: -1;
+    filter: blur(5px);
+
+    z-index: 0;
 }
 
 .portfolio-hero-content {
