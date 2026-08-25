@@ -2,89 +2,630 @@
 <html lang="en">
 
 <head>
-    <!-- Page Metadata -->
+
+    <!-- ==========================================
+         PAGE METADATA
+    ========================================== -->
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>Contact | Justin Pitlik</title>
 
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
 </head>
+
 
 <body id="top">
 
-    <!-- Header / Navigation -->
+    <!-- ==========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+
     <header>
+
         <nav class="container">
 
             <!-- Logo -->
-            <a href="#top" class="logo">JP</a>
+            <a href="index.html" class="logo">
+                JP
+            </a>
 
             <!-- Navigation Links -->
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="experience.html">Portfolio</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="experience.html">Portfolio</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
             </ul>
 
-            <div class="menu-toggle" id="menuToggle">
+            <!-- Mobile Menu -->
+            <div
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+            >
                 ☰
             </div>
 
             <!-- Dark Mode Toggle -->
-            <button id="themeToggle">🌙</button>
+            <button
+                id="themeToggle"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
 
         </nav>
+
     </header>
 
-    <!-- Contact Page -->
+
     <main>
-        <section class="section container contact-page">
-            <span class="tag">Available for Opportunities</span>
 
-            <h1>Let’s Connect</h1>
+        <!-- ==========================================
+             CONTACT HERO
+        ========================================== -->
 
-            <p class="contact-intro">
-                I’m currently exploring opportunities in Implementation Management,
-                Solutions Consulting, Customer Success, Technical Account Management,
-                Project Management, and Product Operations.
-            </p>
+        <section class="contact-hero container">
 
-            <div class="contact-card">
-                <h2>Contact Information</h2>
+            <div class="contact-hero-grid">
 
-                <div class="contact-item">
-                    <strong>Email</strong>
-                    <a href="mailto:justin_pitlik@yahoo.com">justin_pitlik@yahoo.com</a>
+                <!-- Main Copy -->
+                <div class="contact-hero-content">
+
+                    <span class="tag">
+                        Available for Opportunities
+                    </span>
+
+                    <p class="hero-eyebrow">
+                        Let's talk.
+                    </p>
+
+                    <h1>
+                        I'm looking for the next problem worth solving.
+                    </h1>
+
+                    <p class="contact-lead">
+                        I'm currently exploring opportunities where I can
+                        combine SaaS implementation, customer collaboration,
+                        workflow configuration, and technical problem-solving
+                        to help teams deliver better solutions.
+                    </p>
+
+                    <p class="contact-personal">
+                        Whether you're hiring for an implementation role,
+                        building a customer-facing technical team, or simply
+                        think my background could be a fit for something you're
+                        working on, I'd be happy to connect.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="mailto:justin_pitlik@yahoo.com"
+                            class="btn-primary"
+                        >
+                            Email Me
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/justin-pitlik/"
+                            class="btn-secondary"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            LinkedIn
+                        </a>
+
+                    </div>
+
                 </div>
 
-                <div class="contact-item">
-                    <strong>LinkedIn</strong>
-                    <a href="https://www.linkedin.com/in/justin-pitlik/" target="_blank">
-                        linkedin.com/in/justin-pitlik
-                    </a>
+
+                <!-- Contact Snapshot -->
+                <div class="contact-snapshot">
+
+                    <span class="contact-snapshot-label">
+                        Quick Snapshot
+                    </span>
+
+                    <div class="contact-snapshot-item">
+
+                        <strong>
+                            Based In
+                        </strong>
+
+                        <span>
+                            Pittsburgh, Pennsylvania Area
+                        </span>
+
+                    </div>
+
+
+                    <div class="contact-snapshot-item">
+
+                        <strong>
+                            Experience
+                        </strong>
+
+                        <span>
+                            6+ Years in SaaS Implementation & Configuration
+                        </span>
+
+                    </div>
+
+
+                    <div class="contact-snapshot-item">
+
+                        <strong>
+                            Focus
+                        </strong>
+
+                        <span>
+                            Implementation • Solutions • Customer Success
+                        </span>
+
+                    </div>
+
+
+                    <div class="contact-snapshot-item">
+
+                        <strong>
+                            Best Way to Reach Me
+                        </strong>
+
+                        <a href="mailto:justin_pitlik@yahoo.com">
+                            justin_pitlik@yahoo.com
+                        </a>
+
+                    </div>
+
                 </div>
 
-                <div class="contact-item">
-                    <strong>Location</strong>
-                    <p>Pittsburgh, PA Area</p>
-                </div>
             </div>
 
-            <div class="hero-buttons">
-                <a href="mailto:justin_pitlik@yahoo.com" class="btn-primary">
-                    Email Me
-                </a>
-
-                <a href="https://www.linkedin.com/in/justin-pitlik/"
-                   class="btn-primary"
-                   target="_blank">
-                    View LinkedIn
-                </a>
-            </div>
         </section>
+
+
+        <!-- ==========================================
+             WHAT I'M LOOKING FOR
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <span class="section-kicker">
+                    What I'm Looking For
+                </span>
+
+                <h2>
+                    Roles where customer needs and technology meet.
+                </h2>
+
+                <p class="section-intro">
+                    My experience has naturally positioned me for roles that
+                    combine technical understanding, customer communication,
+                    implementation strategy, and process improvement.
+                </p>
+
+
+                <div class="contact-role-grid">
+
+                    <div class="contact-role-card">
+
+                        <span class="contact-role-number">
+                            01
+                        </span>
+
+                        <h3>
+                            Implementation
+                        </h3>
+
+                        <p>
+                            Implementation Manager, Implementation Consultant,
+                            Implementation Specialist, and related customer
+                            onboarding roles.
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-role-card">
+
+                        <span class="contact-role-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Solutions
+                        </h3>
+
+                        <p>
+                            Solutions Consultant, Solutions Architect, and
+                            customer-facing roles that translate business
+                            requirements into technical solutions.
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-role-card">
+
+                        <span class="contact-role-number">
+                            03
+                        </span>
+
+                        <h3>
+                            Customer & Technical Success
+                        </h3>
+
+                        <p>
+                            Technical Account Management, Customer Success,
+                            application support, and customer-focused technical
+                            roles.
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-role-card">
+
+                        <span class="contact-role-number">
+                            04
+                        </span>
+
+                        <h3>
+                            Projects & Operations
+                        </h3>
+
+                        <p>
+                            Project Management, Product Operations, process
+                            improvement, and cross-functional delivery roles.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             WHAT I CAN BRING
+        ========================================== -->
+
+        <section class="section container">
+
+            <div class="contact-value-grid">
+
+                <div>
+
+                    <span class="section-kicker">
+                        What I Can Bring
+                    </span>
+
+                    <h2>
+                        More than configuration.
+                    </h2>
+
+                    <p class="section-intro">
+                        I've spent years working between customers, systems,
+                        and internal teams. That gives me a perspective that
+                        combines implementation execution with the human side
+                        of software adoption.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-value-list">
+
+                    <div class="contact-value-item">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h3>
+                                Customer Communication
+                            </h3>
+
+                            <p>
+                                Comfortable translating technical concepts and
+                                requirements across different audiences.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-value-item">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h3>
+                                Implementation Ownership
+                            </h3>
+
+                            <p>
+                                Experience supporting customers from discovery
+                                and configuration through testing, training,
+                                go-live, and hypercare.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-value-item">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h3>
+                                Process Improvement
+                            </h3>
+
+                            <p>
+                                Always looking for ways to make workflows,
+                                implementations, and customer experiences more
+                                efficient.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-value-item">
+
+                        <span>✓</span>
+
+                        <div>
+
+                            <h3>
+                                Technical Curiosity
+                            </h3>
+
+                            <p>
+                                Continuing to expand my CRM, development, and
+                                technical skill set through certifications and
+                                hands-on projects.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CONTACT OPTIONS
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <span class="section-kicker">
+                    Get in Touch
+                </span>
+
+                <h2>
+                    Pick whichever way works best.
+                </h2>
+
+                <p class="section-intro">
+                    I'm happy to talk about opportunities, projects, my
+                    experience, or anything you've seen throughout this site.
+                </p>
+
+
+                <div class="contact-options-grid">
+
+                    <!-- Email -->
+                    <a
+                        href="mailto:justin_pitlik@yahoo.com"
+                        class="contact-option-card"
+                    >
+
+                        <div class="contact-option-icon">
+                            @
+                        </div>
+
+                        <div>
+
+                            <span class="contact-option-label">
+                                Email
+                            </span>
+
+                            <h3>
+                                Send me a message
+                            </h3>
+
+                            <p>
+                                justin_pitlik@yahoo.com
+                            </p>
+
+                            <span class="contact-option-action">
+                                Email Me →
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- LinkedIn -->
+                    <a
+                        href="https://www.linkedin.com/in/justin-pitlik/"
+                        class="contact-option-card"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        <div class="contact-option-icon">
+                            in
+                        </div>
+
+                        <div>
+
+                            <span class="contact-option-label">
+                                LinkedIn
+                            </span>
+
+                            <h3>
+                                Connect professionally
+                            </h3>
+
+                            <p>
+                                View my experience, recommendations, and
+                                professional activity.
+                            </p>
+
+                            <span class="contact-option-action">
+                                View LinkedIn →
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Portfolio -->
+                    <a
+                        href="experience.html"
+                        class="contact-option-card"
+                    >
+
+                        <div class="contact-option-icon">
+                            ↗
+                        </div>
+
+                        <div>
+
+                            <span class="contact-option-label">
+                                Portfolio
+                            </span>
+
+                            <h3>
+                                Explore my work
+                            </h3>
+
+                            <p>
+                                See implementation examples, certifications,
+                                and my Workflow Builder project.
+                            </p>
+
+                            <span class="contact-option-action">
+                                View Portfolio →
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             FINAL PERSONAL NOTE
+        ========================================== -->
+
+        <section class="section container">
+
+            <div class="contact-note">
+
+                <span class="quote-mark">
+                    “
+                </span>
+
+                <h2>
+                    Thanks for taking the time to look through my work.
+                </h2>
+
+                <p>
+                    Job searches can sometimes reduce people to titles,
+                    keywords, and bullet points. One of the reasons I built
+                    this site was to provide a better picture of how I think,
+                    what I've worked on, and what I enjoy doing.
+                </p>
+
+                <p>
+                    If anything here feels relevant to what your team is
+                    building, I'd genuinely enjoy hearing from you.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="mailto:justin_pitlik@yahoo.com"
+                        class="btn-primary"
+                    >
+                        Start a Conversation
+                    </a>
+
+                    <a
+                        href="about.html"
+                        class="btn-secondary"
+                    >
+                        More About Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
+
 
     <!-- ==========================================
          FOOTER
@@ -106,8 +647,13 @@
 
     </footer>
 
-    <!-- JavaScript -->
+
+    <!-- ==========================================
+         JAVASCRIPT
+    ========================================== -->
+
     <script src="script.js"></script>
 
 </body>
+
 </html>

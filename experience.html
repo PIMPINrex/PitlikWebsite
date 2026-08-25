@@ -8,13 +8,27 @@
     ========================================== -->
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
     <title>Portfolio | Justin Pitlik</title>
 
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
 </head>
+
 
 <body id="top">
 
@@ -23,80 +37,334 @@
     ========================================== -->
 
     <header>
+
         <nav class="container">
 
             <!-- Logo -->
-            <a href="#top" class="logo">JP</a>
+            <a href="index.html" class="logo">
+                JP
+            </a>
+
 
             <!-- Navigation Links -->
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="experience.html">Portfolio</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="experience.html">Portfolio</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
             </ul>
 
-            <div class="menu-toggle" id="menuToggle">
+
+            <!-- Mobile Navigation -->
+            <div
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+            >
                 ☰
             </div>
 
+
             <!-- Dark Mode Toggle -->
-            <button id="themeToggle">🌙</button>
+            <button
+                id="themeToggle"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
 
         </nav>
+
     </header>
+
 
     <main>
 
         <!-- ==========================================
-             PORTFOLIO INTRODUCTION
+             PORTFOLIO HERO
         ========================================== -->
 
-        <section class="section container">
+        <section class="portfolio-hero container">
 
-            <h1>Professional Portfolio</h1>
+            <div class="portfolio-hero-content">
 
-            <p>
-                A closer look at my implementation experience,
-                workflow configuration background, and approach
-                to delivering successful customer solutions.
-            </p>
-            <!-- Company Showcase -->
+                <span class="tag">
+                    My Work
+                </span>
 
-            <div class="company-showcase">
+                <p class="hero-eyebrow">
+                    Behind the solutions.
+                </p>
 
-                <div class="company-slider">
+                <h1>
+                    Turning requirements into solutions people can actually use.
+                </h1>
 
-                    <div class="slides">
-                        <!-- Original -->
-                        <img src="assets/companies/ach.png" alt="ACH">
-                        <img src="assets/companies/cj-schwans.png" alt="CJ Schwans">
-                        <img src="assets/companies/gfs.png" alt="Gordon Food Service">
-                        <img src="assets/companies/herrs.png" alt="Herr's">
-                        <img src="assets/companies/keurig-drpepper.png" alt="Keurig Dr. Pepper">
-                        <img src="assets/companies/lanxess.png" alt="Lanxess">
-                        <img src="assets/companies/lidl.png" alt="Lidl">
-                        <img src="assets/companies/mark-anthony.png" alt="Mark Anthony Group">
-                        <img src="assets/companies/pdi-healthcare.png" alt="PDI Healthcare">
-                        <img src="assets/companies/pepsi-co.png" alt="PepsiCo">
-                        <img src="assets/companies/schwans.png" alt="Schwans">
-                        <img src="assets/companies/wonderful-company.png" alt="Wonderful Company">
-                        <img src="assets/companies/kimberly-clark.png" alt="Kimberly Clark Professional">
+                <p class="portfolio-lead">
+                    My work has taken me through discovery, configuration,
+                    testing, training, troubleshooting, go-live, and long-term
+                    customer support.
+                </p>
 
-                        <!-- Duplicate -->
-                        <img src="assets/companies/ach.png" alt="ACH">
-                        <img src="assets/companies/cj-schwans.png" alt="CJ Schwans">
-                        <img src="assets/companies/gfs.png" alt="Gordon Food Service">
-                        <img src="assets/companies/herrs.png" alt="Herr's">
-                        <img src="assets/companies/keurig-drpepper.png" alt="Keurig Dr. Pepper">
-                        <img src="assets/companies/lanxess.png" alt="Lanxess">
-                        <img src="assets/companies/lidl.png" alt="Lidl">
-                        <img src="assets/companies/mark-anthony.png" alt="Mark Anthony Group">
-                        <img src="assets/companies/pdi-healthcare.png" alt="PDI Healthcare">
-                        <img src="assets/companies/pepsi-co.png" alt="PepsiCo">
-                        <img src="assets/companies/schwans.png" alt="Schwans">
-                        <img src="assets/companies/wonderful-company.png" alt="Wonderful Company">
-                        <img src="assets/companies/kimberly-clark.png" alt="Kimberly Clark Professional">
+                <p class="portfolio-personal">
+                    This page is a closer look at how I approach implementation
+                    challenges, the customers and environments I've supported,
+                    and the projects I'm building as I continue expanding my
+                    technical skills.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#case-studies"
+                        class="btn-primary"
+                    >
+                        Explore My Work
+                    </a>
+
+                    <a
+                        href="contact.html"
+                        class="btn-secondary"
+                    >
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CUSTOMER / COMPANY EXPERIENCE
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <span class="section-kicker">
+                    Customer Experience
+                </span>
+
+                <h2>
+                    Experience across a wide range of organizations.
+                </h2>
+
+                <p class="section-intro">
+                    Throughout my implementation work, I've supported
+                    organizations with different levels of complexity,
+                    regulatory requirements, user populations, and business
+                    processes. That variety taught me that there is rarely a
+                    one-size-fits-all implementation.
+                </p>
+
+
+                <!-- Company Showcase -->
+                <div class="company-showcase">
+
+                    <div class="company-slider">
+
+                        <div class="slides">
+
+                            <!-- Original Logos -->
+
+                            <img
+                                src="assets/companies/ach.png"
+                                alt="ACH"
+                            >
+
+                            <img
+                                src="assets/companies/cj-schwans.png"
+                                alt="CJ Schwan's"
+                            >
+
+                            <img
+                                src="assets/companies/gfs.png"
+                                alt="Gordon Food Service"
+                            >
+
+                            <img
+                                src="assets/companies/herrs.png"
+                                alt="Herr's"
+                            >
+
+                            <img
+                                src="assets/companies/keurig-drpepper.png"
+                                alt="Keurig Dr Pepper"
+                            >
+
+                            <img
+                                src="assets/companies/lanxess.png"
+                                alt="Lanxess"
+                            >
+
+                            <img
+                                src="assets/companies/lidl.png"
+                                alt="Lidl"
+                            >
+
+                            <img
+                                src="assets/companies/mark-anthony.png"
+                                alt="Mark Anthony Group"
+                            >
+
+                            <img
+                                src="assets/companies/pdi-healthcare.png"
+                                alt="PDI Healthcare"
+                            >
+
+                            <img
+                                src="assets/companies/pepsi-co.png"
+                                alt="PepsiCo"
+                            >
+
+                            <img
+                                src="assets/companies/schwans.png"
+                                alt="Schwan's"
+                            >
+
+                            <img
+                                src="assets/companies/wonderful-company.png"
+                                alt="The Wonderful Company"
+                            >
+
+                            <img
+                                src="assets/companies/kimberly-clark.png"
+                                alt="Kimberly-Clark Professional"
+                            >
+
+
+                            <!-- Duplicate Logos for Continuous Animation -->
+
+                            <img
+                                src="assets/companies/ach.png"
+                                alt="ACH"
+                            >
+
+                            <img
+                                src="assets/companies/cj-schwans.png"
+                                alt="CJ Schwan's"
+                            >
+
+                            <img
+                                src="assets/companies/gfs.png"
+                                alt="Gordon Food Service"
+                            >
+
+                            <img
+                                src="assets/companies/herrs.png"
+                                alt="Herr's"
+                            >
+
+                            <img
+                                src="assets/companies/keurig-drpepper.png"
+                                alt="Keurig Dr Pepper"
+                            >
+
+                            <img
+                                src="assets/companies/lanxess.png"
+                                alt="Lanxess"
+                            >
+
+                            <img
+                                src="assets/companies/lidl.png"
+                                alt="Lidl"
+                            >
+
+                            <img
+                                src="assets/companies/mark-anthony.png"
+                                alt="Mark Anthony Group"
+                            >
+
+                            <img
+                                src="assets/companies/pdi-healthcare.png"
+                                alt="PDI Healthcare"
+                            >
+
+                            <img
+                                src="assets/companies/pepsi-co.png"
+                                alt="PepsiCo"
+                            >
+
+                            <img
+                                src="assets/companies/schwans.png"
+                                alt="Schwan's"
+                            >
+
+                            <img
+                                src="assets/companies/wonderful-company.png"
+                                alt="The Wonderful Company"
+                            >
+
+                            <img
+                                src="assets/companies/kimberly-clark.png"
+                                alt="Kimberly-Clark Professional"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quick Context -->
+                <div class="portfolio-context-grid">
+
+                    <div class="portfolio-context-card">
+
+                        <span class="impact-number">
+                            10–15
+                        </span>
+
+                        <p>
+                            Client accounts supported across different
+                            industries and levels of complexity.
+                        </p>
+
+                    </div>
+
+
+                    <div class="portfolio-context-card">
+
+                        <span class="impact-number">
+                            1,000+
+                        </span>
+
+                        <p>
+                            Users supported within large enterprise SaaS
+                            environments.
+                        </p>
+
+                    </div>
+
+
+                    <div class="portfolio-context-card">
+
+                        <span class="impact-number">
+                            2
+                        </span>
+
+                        <p>
+                            Validated customer implementations requiring
+                            heightened testing and documentation.
+                        </p>
 
                     </div>
 
@@ -106,54 +374,374 @@
 
         </section>
 
+
+        <!-- ==========================================
+             FEATURED IMPLEMENTATION CASE STUDIES
+        ========================================== -->
+
+        <section
+            id="case-studies"
+            class="section container"
+        >
+
+            <span class="section-kicker">
+                Implementation Stories
+            </span>
+
+            <h2>
+                Different problems require different solutions.
+            </h2>
+
+            <p class="section-intro">
+                These examples represent some of the recurring challenges I've
+                encountered in implementation work and how I approach solving
+                them with customers and internal teams.
+            </p>
+
+
+            <div class="case-studies-grid">
+
+                <!-- Case Study 1 -->
+                <article class="case-study-large">
+
+                    <div class="case-study-number">
+                        01
+                    </div>
+
+                    <div class="case-study-heading">
+
+                        <span class="case-category">
+                            Regulated Environment
+                        </span>
+
+                        <h3>
+                            Healthcare Workflow Validation
+                        </h3>
+
+                    </div>
+
+
+                    <div class="case-study-content">
+
+                        <div class="case-item">
+
+                            <strong>
+                                Challenge
+                            </strong>
+
+                            <p>
+                                Supported workflow changes in a regulated
+                                healthcare environment where validation was
+                                required.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                My Role
+                            </strong>
+
+                            <p>
+                                Helped configure workflows, support requirements,
+                                and assist with implementation needs.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                Result
+                            </strong>
+
+                            <p>
+                                Delivered workflow updates while supporting
+                                compliance-focused customer requirements.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Case Study 2 -->
+                <article class="case-study-large">
+
+                    <div class="case-study-number">
+                        02
+                    </div>
+
+                    <div class="case-study-heading">
+
+                        <span class="case-category">
+                            Process Improvement
+                        </span>
+
+                        <h3>
+                            Workflow Optimization
+                        </h3>
+
+                    </div>
+
+
+                    <div class="case-study-content">
+
+                        <div class="case-item">
+
+                            <strong>
+                                Challenge
+                            </strong>
+
+                            <p>
+                                Customers needed more efficient approval and
+                                job-routing processes.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                My Role
+                            </strong>
+
+                            <p>
+                                Worked with customers and CSMs to identify
+                                optimization opportunities and implement
+                                solutions.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                Result
+                            </strong>
+
+                            <p>
+                                Improved approval processes, consistency, and
+                                efficiency across customer workflows.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Case Study 3 -->
+                <article class="case-study-large">
+
+                    <div class="case-study-number">
+                        03
+                    </div>
+
+                    <div class="case-study-heading">
+
+                        <span class="case-category">
+                            Customer Onboarding
+                        </span>
+
+                        <h3>
+                            Customer Implementation Support
+                        </h3>
+
+                    </div>
+
+
+                    <div class="case-study-content">
+
+                        <div class="case-item">
+
+                            <strong>
+                                Challenge
+                            </strong>
+
+                            <p>
+                                New customers needed support from setup through
+                                go-live.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                My Role
+                            </strong>
+
+                            <p>
+                                Partnered with client-facing teams to gather
+                                needs, configure solutions, test workflows, and
+                                support launch.
+                            </p>
+
+                        </div>
+
+
+                        <div class="case-item">
+
+                            <strong>
+                                Result
+                            </strong>
+
+                            <p>
+                                Helped customers move from offline processes
+                                into optimized and more efficient digital
+                                workflow solutions.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
         <!-- ==========================================
              FEATURED PERSONAL PROJECT
         ========================================== -->
 
-        <section class="section container" id="workflow-builder">
+        <section
+            id="workflow-builder"
+            class="section section-soft"
+        >
 
-            <h2>Featured Personal Project</h2>
+            <div class="container">
 
-            <div class="cards">
+                <span class="section-kicker">
+                    Building Beyond My Day Job
+                </span>
 
-                <article class="card project-card">
+                <h2>
+                    Turning my workflow experience into something I can build myself.
+                </h2>
 
-                    <img src="assets/workflow-builder-preview.png"
-                        alt="Preview of Justin Pitlik's React Workflow Builder application" class="project-image">
+                <p class="section-intro">
+                    I've spent years configuring workflow software for
+                    customers. Workflow Builder gives me an opportunity to
+                    approach that same problem from the other side — designing
+                    and developing the application myself.
+                </p>
 
-                    <div class="project-content">
 
-                        <p class="project-label"></p>
+                <article class="featured-project">
 
-                        <h3>Workflow Builder</h3>
+                    <!-- Project Image -->
+                    <div class="featured-project-image">
+
+                        <img
+                            src="assets/workflow-builder-preview.png"
+                            alt="Preview of Justin Pitlik's React Workflow Builder application"
+                        >
+
+                    </div>
+
+
+                    <!-- Project Information -->
+                    <div class="featured-project-content">
+
+                        <span class="case-category">
+                            Personal Development Project
+                        </span>
+
+                        <h3>
+                            Workflow Builder
+                        </h3>
 
                         <p>
-                            A responsive workflow management application I am building
-                            with React and Vite. The project allows users to create workflow
-                            steps, assign statuses, validate form input, and organize a
-                            visual process from start to completion.
+                            A responsive workflow management application I'm
+                            building with React and Vite. Users can create
+                            workflow steps, assign statuses, validate form
+                            input, and organize a visual process from start to
+                            completion.
                         </p>
 
                         <p>
-                            This project demonstrates my growing front-end development
-                            skills while applying my professional experience in workflow
-                            configuration, implementation, and process optimization.
+                            What makes this project especially meaningful to me
+                            is that it connects my professional experience with
+                            the technical skills I'm continuing to develop.
+                            Instead of only configuring workflow software, I'm
+                            learning how the software itself is built.
                         </p>
+
+
+                        <div class="project-learning">
+
+                            <span>
+                                What I'm practicing
+                            </span>
+
+                            <ul>
+
+                                <li>
+                                    Component-based UI development
+                                </li>
+
+                                <li>
+                                    State management and dynamic lists
+                                </li>
+
+                                <li>
+                                    Responsive interface design
+                                </li>
+
+                                <li>
+                                    GitHub-based development workflow
+                                </li>
+
+                                <li>
+                                    Deployment through Netlify
+                                </li>
+
+                            </ul>
+
+                        </div>
+
 
                         <p class="project-tech">
-                            <strong>Built with:</strong>
+
+                            <strong>
+                                Built with:
+                            </strong>
+
                             React · JavaScript · Vite · CSS · GitHub · Netlify
+
                         </p>
+
 
                         <div class="hero-buttons">
 
-                            <a href="https://workflowbuilderpitlik.netlify.app/" class="btn-primary" target="_blank"
-                                rel="noopener noreferrer">
+                            <a
+                                href="https://workflowbuilderpitlik.netlify.app/"
+                                class="btn-primary"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 View Live Demo
                             </a>
 
-                            <a href="https://github.com/PIMPINrex/workflow-builder" class="btn-primary" target="_blank"
-                                rel="noopener noreferrer">
+                            <a
+                                href="https://github.com/PIMPINrex/workflow-builder"
+                                class="btn-secondary"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 View Source Code
                             </a>
 
@@ -169,17 +757,29 @@
 
 
         <!-- ==========================================
-     CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
-========================================== -->
+             CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+        ========================================== -->
 
-        <section id="certifications" class="section container">
+        <section
+            id="certifications"
+            class="section container"
+        >
 
-            <h2>Certifications & Professional Development</h2>
+            <span class="section-kicker">
+                Continued Learning
+            </span>
+
+            <h2>
+                I'm still building the next version of my skill set.
+            </h2>
 
             <p class="certifications-intro">
-                Continuing to expand my expertise in SaaS implementation,
-                CRM platforms, project management, and customer-focused solutions.
+                My professional experience has given me a strong foundation in
+                implementation and customer solutions. I'm continuing to expand
+                that foundation through CRM, Revenue Operations, project
+                management, and technical development.
             </p>
+
 
             <div class="certifications-grid">
 
@@ -190,20 +790,32 @@
                         ✓
                     </div>
 
-                    <div class="certification-content">
-                        <span class="certification-provider">HubSpot Academy</span>
 
-                        <h3>Revenue Operations Certification</h3>
+                    <div class="certification-content">
+
+                        <span class="certification-provider">
+                            HubSpot Academy
+                        </span>
+
+                        <h3>
+                            Revenue Operations Certification
+                        </h3>
 
                         <p>
-                            Professional development focused on aligning people,
-                            processes, systems, and data across the customer lifecycle.
+                            Professional development focused on aligning
+                            people, processes, systems, and data across the
+                            customer lifecycle.
                         </p>
 
-                        <!-- Add your credential URL when available -->
-                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7498023288044986370/" class="certification-link" target="_blank">
+                        <a
+                            href="https://www.linkedin.com/feed/update/urn:li:activity:7498023288044986370/"
+                            class="certification-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             View Credential →
                         </a>
+
                     </div>
 
                 </div>
@@ -216,10 +828,16 @@
                         ✓
                     </div>
 
-                    <div class="certification-content">
-                        <span class="certification-provider">LinkedIn Learning</span>
 
-                        <h3>Project Management Foundations</h3>
+                    <div class="certification-content">
+
+                        <span class="certification-provider">
+                            LinkedIn Learning
+                        </span>
+
+                        <h3>
+                            Project Management Foundations
+                        </h3>
 
                         <p>
                             Professional development in project planning,
@@ -227,38 +845,48 @@
                             and successful project delivery.
                         </p>
 
-                        <!-- Add your credential URL when available -->
-                        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7468017586111311872/" class="certification-link" target="_blank">
+                        <a
+                            href="https://www.linkedin.com/feed/update/urn:li:activity:7468017586111311872/"
+                            class="certification-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             View Credential →
                         </a>
+
                     </div>
 
                 </div>
 
 
-                <!-- Future Certification -->
+                <!-- Continued Learning -->
                 <div class="certification-card certification-progress">
 
                     <div class="certification-badge">
                         +
                     </div>
 
+
                     <div class="certification-content">
+
                         <span class="certification-provider">
-                            Continued Learning
+                            What's Next
                         </span>
 
-                        <h3>More Certifications Coming</h3>
+                        <h3>
+                            Continued Professional Development
+                        </h3>
 
                         <p>
-                            Continuing professional development in CRM,
-                            Revenue Operations, SaaS implementation, and
-                            customer solutions.
+                            Continuing to build practical knowledge across CRM
+                            platforms, Revenue Operations, SaaS implementation,
+                            and front-end development.
                         </p>
 
                         <span class="in-progress">
-                            In Progress
+                            Always Learning
                         </span>
+
                     </div>
 
                 </div>
@@ -267,239 +895,231 @@
 
         </section>
 
+
         <!-- ==========================================
-             FEATURED IMPLEMENTATION EXPERIENCE
+             IMPLEMENTATION PROCESS
         ========================================== -->
+<!--
+        <section
+            id="process"
+            class="section section-soft"
+        >
 
-        <section class="section container">
+            <div class="container">
 
-            <h2>Featured Implementation Experience</h2>
+                <span class="section-kicker">
+                    How I Work
+                </span>
 
-            <div class="cards">
+                <h2>
+                    A successful implementation is a journey, not a handoff.
+                </h2>
 
-                <div class="card case-study">
-                    <h3>Healthcare Workflow Validation</h3>
+                <p class="section-intro">
+                    Whether I'm configuring a new environment or improving an
+                    existing one, I approach implementation as a continuous
+                    partnership between the customer, the technology, and the
+                    people responsible for delivering it.
+                </p>
 
-                    <div class="case-item">
-                        <strong>Challenge</strong>
-                        <p>Supported workflow changes in a regulated healthcare environment where validation was
-                            required.</p>
+
+                <div class="process-grid">
+
+                    <div class="process-step">
+
+                        <span class="process-number">
+                            01
+                        </span>
+
+                        <h3>
+                            Discover
+                        </h3>
+
+                        <p>
+                            Understand customer goals, business requirements,
+                            pain points, and current processes.
+                        </p>
+
                     </div>
 
-                    <div class="case-item">
-                        <strong>My Role</strong>
-                        <p>Helped configure workflows, support requirements, and assist with implementation needs.</p>
+
+                    <div class="process-step">
+
+                        <span class="process-number">
+                            02
+                        </span>
+
+                        <h3>
+                            Configure
+                        </h3>
+
+                        <p>
+                            Translate those requirements into scalable
+                            workflows, forms, rules, and system functionality.
+                        </p>
+
                     </div>
 
-                    <div class="case-item">
-                        <strong>Result</strong>
-                        <p>Delivered workflow updates while supporting compliance-focused customer requirements.</p>
-                    </div>
-                </div>
 
-                <div class="card case-study">
-                    <h3>Workflow Optimization</h3>
+                    <div class="process-step">
 
-                    <div class="case-item">
-                        <strong>Challenge</strong>
-                        <p>Customers needed more efficient approval and job routing processes.</p>
-                    </div>
+                        <span class="process-number">
+                            03
+                        </span>
 
-                    <div class="case-item">
-                        <strong>My Role</strong>
-                        <p>Worked with customers and CSMs to identify optimization opportunities and implement
-                            solutions.</p>
+                        <h3>
+                            Test
+                        </h3>
+
+                        <p>
+                            Review real-world scenarios, troubleshoot issues,
+                            support UAT, and validate the solution.
+                        </p>
+
                     </div>
 
-                    <div class="case-item">
-                        <strong>Result</strong>
-                        <p>Improved approval processes, consistency, and efficiency across customer workflows.</p>
-                    </div>
-                </div>
 
-                <div class="card case-study">
-                    <h3>Customer Implementation Support</h3>
+                    <div class="process-step">
 
-                    <div class="case-item">
-                        <strong>Challenge</strong>
-                        <p>New customers needed support from setup through go-live.</p>
-                    </div>
+                        <span class="process-number">
+                            04
+                        </span>
 
-                    <div class="case-item">
-                        <strong>My Role</strong>
-                        <p>Partnered with client-facing teams to gather needs, configure solutions, test workflows, and
-                            support launch.</p>
+                        <h3>
+                            Launch
+                        </h3>
+
+                        <p>
+                            Support training, deployment, adoption, go-live,
+                            and the early hypercare period.
+                        </p>
+
                     </div>
 
-                    <div class="case-item">
-                        <strong>Result</strong>
-                        <p>Helped customers successfully adopt offline workflows to an optimized and efficient workflow
-                            solutions.</p>
+
+                    <div class="process-step">
+
+                        <span class="process-number">
+                            05
+                        </span>
+
+                        <h3>
+                            Optimize
+                        </h3>
+
+                        <p>
+                            Listen to feedback, solve problems, and continue
+                            improving the customer experience.
+                        </p>
+
                     </div>
-                </div>
 
-            </div>
-        </section>
-
-        <!-- ==========================================
-             IMPLEMENTATION PROCESS / HOW I WORK
-        ========================================== -->
-
-        <section class="section container">
-
-            <h2>How I Work</h2>
-
-            <div class="cards">
-
-                <!-- Step 1 -->
-                <div class="card">
-                    <h3>1. Discover</h3>
-                    <p>
-                        Understand customer goals, business requirements,
-                        pain points, and workflow needs.
-                    </p>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="card">
-                    <h3>2. Configure</h3>
-                    <p>
-                        Build scalable workflow solutions aligned
-                        with customer processes and operational goals.
-                    </p>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="card">
-                    <h3>3. Test & Validate</h3>
-                    <p>
-                        Review workflows, troubleshoot issues,
-                        support UAT, and confirm requirements are met.
-                    </p>
-                </div>
-
-                <!-- Step 4 -->
-                <div class="card">
-                    <h3>4. Launch</h3>
-                    <p>
-                        Support go-live, customer adoption,
-                        documentation, and training needs.
-                    </p>
-                </div>
-
-                <!-- Step 5 -->
-                <div class="card">
-                    <h3>5. Optimize</h3>
-                    <p>
-                        Identify opportunities to improve processes,
-                        reduce friction, and support long-term success.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ==========================================
-             CORE PROFESSIONAL STRENGTHS
-        ========================================== 
-
-        <section class="section container">
-
-            <h2>What I Bring</h2>
-
-            <div class="skills-grid">
-
-                <span>SaaS Implementation</span>
-                <span>Workflow Configuration</span>
-                <span>Requirements Gathering</span>
-                <span>Customer Onboarding</span>
-                <span>Process Improvement</span>
-                <span>Application Support</span>
-                <span>Technical Troubleshooting</span>
-                <span>Documentation</span>
-                <span>Cross-Functional Collaboration</span>
-                <span>Project Coordination</span>
-                <span>Customer Success</span>
-                <span>Software Integrations</span>
-
-            </div>
-
-        </section> -->
-
-        <!-- ==========================================
-             PROFESSIONAL FOCUS AREAS
-        ========================================== 
-
-        <section class="section container">
-
-            <h2>Professional Focus</h2>
-
-            <div class="cards">
-
-                <!-- Focus Area 1 
-                <div class="card">
-                    <h3>Implementation Management</h3>
-                    <p>
-                        Helping customers move from requirements to
-                        successful launch with organized, thoughtful execution.
-                    </p>
-                </div>
-
-                <!-- Focus Area 2 
-                <div class="card">
-                    <h3>Solutions Consulting</h3>
-                    <p>
-                        Translating customer needs into practical workflow
-                        and system configuration solutions.
-                    </p>
-                </div>
-
-                <!-- Focus Area 3 
-                <div class="card">
-                    <h3>Customer Success</h3>
-                    <p>
-                        Driving adoption, improving experiences, and helping
-                        customers receive long-term value from technology.
-                    </p>
                 </div>
 
             </div>
 
         </section> -->
 
+
         <!-- ==========================================
-             OPEN TO OPPORTUNITIES
+             PERSONAL PORTFOLIO PHILOSOPHY
         ========================================== -->
 
         <section class="section container">
 
-            <h2>Open to Opportunities</h2>
+            <div class="portfolio-philosophy">
 
-            <p class="opportunities-text">
-                I am currently exploring roles in Implementation Management,
-                Solutions Consulting, Customer Success, Technical Account
-                Management, Project Management, and Product Operations.
-            </p>
+                <div>
 
-            <!-- Call-To-Action Buttons -->
-            <div class="hero-buttons">
+                    <span class="section-kicker">
+                        What This Portfolio Represents
+                    </span>
 
-                <a href="contact.html" class="btn-primary">
-                    Contact Me
-                </a>
+                    <h2>
+                        I'm interested in the space between people, processes, and technology.
+                    </h2>
 
-                <a href="https://www.linkedin.com/in/justin-pitlik/" class="btn-primary" target="_blank">
-                    View LinkedIn
-                </a>
+                </div>
 
-                <!-- Resume Download (Enable When Ready)
-                <a href="assets/resume.pdf"
-                   class="btn-secondary"
-                   download="Justin_Pitlik_Resume.pdf">
-                    Download Resume
-                </a>
-                -->
+
+                <div class="portfolio-philosophy-copy">
+
+                    <p>
+                        That's been the common thread throughout my career.
+                        Sometimes the answer is a workflow configuration.
+                        Sometimes it's better documentation. Sometimes it's
+                        troubleshooting an issue or asking a customer one more
+                        question before building anything.
+                    </p>
+
+                    <p>
+                        And sometimes it's opening VS Code and learning how to
+                        build the solution myself.
+                    </p>
+
+                    <p>
+                        I'm continuing to develop because I want to understand
+                        not only how technology should be configured, but how
+                        great software experiences are designed and built.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             FINAL CALL TO ACTION
+        ========================================== -->
+
+        <section class="section container">
+
+            <div class="cta-card">
+
+                <span class="section-kicker">
+                    Let's Build Something Better
+                </span>
+
+                <h2>
+                    I'm ready to bring this experience to my next team.
+                </h2>
+
+                <p>
+                    I'm currently exploring opportunities where I can combine
+                    implementation leadership, customer collaboration,
+                    technical problem solving, and process improvement to help
+                    organizations deliver better software experiences.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="contact.html"
+                        class="btn-primary"
+                    >
+                        Contact Me
+                    </a>
+
+                    <a
+                        href="about.html"
+                        class="btn-secondary"
+                    >
+                        More About Me
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/justin-pitlik/"
+                        class="btn-secondary"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        LinkedIn
+                    </a>
+
+                </div>
 
             </div>
 
@@ -507,7 +1127,8 @@
 
     </main>
 
-   <!-- ==========================================
+
+    <!-- ==========================================
          FOOTER
     ========================================== -->
 
@@ -527,7 +1148,11 @@
 
     </footer>
 
-    <!-- Main JavaScript -->
+
+    <!-- ==========================================
+         MAIN JAVASCRIPT
+    ========================================== -->
+
     <script src="script.js"></script>
 
 </body>

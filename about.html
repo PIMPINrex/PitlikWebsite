@@ -8,12 +8,27 @@
     ========================================== -->
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Justin Pitlik | About</title>
 
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>About | Justin Pitlik</title>
+
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
 </head>
+
 
 <body id="top">
 
@@ -22,28 +37,56 @@
     ========================================== -->
 
     <header>
+
         <nav class="container">
 
             <!-- Logo -->
-            <a href="#top" class="logo">JP</a>
+            <a href="index.html" class="logo">
+                JP
+            </a>
 
             <!-- Navigation Links -->
             <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="experience.html">Portfolio</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="experience.html">Portfolio</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
             </ul>
 
-            <div class="menu-toggle" id="menuToggle">
+            <!-- Mobile Menu -->
+            <div
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+            >
                 ☰
             </div>
 
             <!-- Dark Mode Toggle -->
-            <button id="themeToggle">🌙</button>
+            <button
+                id="themeToggle"
+                aria-label="Toggle dark mode"
+            >
+                🌙
+            </button>
 
         </nav>
+
     </header>
+
 
     <main>
 
@@ -51,32 +94,225 @@
              ABOUT HERO
         ========================================== -->
 
-        <section class="section container">
+        <section class="about-hero container">
 
-            <h1>About Me</h1>
+            <div class="about-hero-grid">
 
-            <div class="about-page-container">
+                <!-- Photo -->
+                <div class="about-hero-image">
 
-                <div class="about-page-image">
-                    <img src="assets/profile.png" alt="Justin Pitlik">
+                    <div class="about-photo-frame">
+
+                        <img
+                            src="assets/profile.png"
+                            alt="Justin Pitlik"
+                        >
+
+                    </div>
+
                 </div>
 
-                <div class="about-page-content">
 
-                    <p>
-                        I'm a SaaS implementation and configuration specialist with over five years of experience helping organizations optimize workflows, deploy enterprise software solutions, and improve operational efficiency.
+                <!-- Introduction -->
+                <div class="about-hero-content">
+
+                    <span class="tag">
+                        A Little About Me
+                    </span>
+
+                    <p class="hero-eyebrow">
+                        Hi, I'm Justin.
+                    </p>
+
+                    <h1>
+                        I like figuring out how things can work better.
+                    </h1>
+
+                    <p class="about-lead">
+                        That curiosity has been a common thread throughout my
+                        career — from studying design and web technology to
+                        configuring enterprise SaaS platforms and helping
+                        customers improve the way their teams work.
                     </p>
 
                     <p>
-                        Throughout my career, I've partnered with clients and cross-functional teams to translate business requirements into scalable technical solutions, configure complex workflows, support software integrations, and ensure successful project delivery.
+                        I'm at my best when I'm somewhere between the customer
+                        and the technology: listening to what someone is trying
+                        to accomplish, asking questions, understanding the
+                        process behind the problem, and helping turn it into a
+                        solution that makes sense.
                     </p>
 
-                    <p>
-                        I enjoy solving problems, streamlining processes, and helping customers get the most value from the technology they use.
-                    </p>
+                    <div class="hero-buttons">
+
+                        <a
+                            href="experience.html"
+                            class="btn-primary"
+                        >
+                            See My Work
+                        </a>
+
+                        <a
+                            href="contact.html"
+                            class="btn-secondary"
+                        >
+                            Get in Touch
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             MY STORY
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <div class="about-story-grid">
+
+                    <div>
+
+                        <span class="section-kicker">
+                            My Story
+                        </span>
+
+                        <h2>
+                            Design led me to technology. Technology led me to implementation.
+                        </h2>
+
+                    </div>
+
+
+                    <div class="about-story-copy">
+
+                        <p>
+                            My professional path started with Graphic
+                            Communications and a concentration in Web Design.
+                            That background taught me to think about both sides
+                            of a solution: how something works and how someone
+                            experiences it.
+                        </p>
+
+                        <p>
+                            That combination eventually led me into SaaS
+                            implementation and configuration. Instead of only
+                            designing an experience, I found myself working
+                            directly with customers to understand their
+                            processes and configure systems around the way
+                            their businesses actually operate.
+                        </p>
+
+                        <p>
+                            Over time, my responsibilities expanded from
+                            configuration into discovery, requirements
+                            gathering, testing, troubleshooting, customer
+                            training, go-live support, release testing, and
+                            ongoing process improvement.
+                        </p>
+
+                        <p>
+                            What I realized along the way is that the part I
+                            enjoy most hasn't changed: taking something complex
+                            and making it easier to understand and use.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             WHAT I ENJOY ABOUT THE WORK
+        ========================================== -->
+
+        <section class="section container">
+
+            <span class="section-kicker">
+                What Keeps Me Interested
+            </span>
+
+            <h2>
+                I enjoy the problems that don't have an obvious answer.
+            </h2>
+
+            <p class="section-intro">
+                Implementation work gives me the opportunity to combine
+                technical thinking, communication, creativity, and
+                problem-solving in the same project.
+            </p>
+
+
+            <div class="personal-values-grid">
+
+                <!-- Value 1 -->
+                <div class="personal-value-card">
+
+                    <span class="personal-value-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Understanding the Why
+                    </h3>
 
                     <p>
-                        My background combines technical expertise with strong communication and relationship-building skills, allowing me to bridge the gap between business needs and system functionality.
+                        Before configuring anything, I want to understand why
+                        the customer needs it. The best solution isn't always
+                        the first request — sometimes asking another question
+                        uncovers a much better approach.
+                    </p>
+
+                </div>
+
+
+                <!-- Value 2 -->
+                <div class="personal-value-card">
+
+                    <span class="personal-value-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Making Complexity Feel Simple
+                    </h3>
+
+                    <p>
+                        Whether I'm building a workflow, troubleshooting an
+                        issue, or explaining a system to a new user, I enjoy
+                        finding ways to make complicated concepts easier to
+                        understand.
+                    </p>
+
+                </div>
+
+
+                <!-- Value 3 -->
+                <div class="personal-value-card">
+
+                    <span class="personal-value-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Seeing the Result
+                    </h3>
+
+                    <p>
+                        One of the most rewarding parts of implementation is
+                        watching something move from a discovery conversation
+                        to a working solution that people depend on every day.
                     </p>
 
                 </div>
@@ -85,35 +321,291 @@
 
         </section>
 
+
         <!-- ==========================================
-             CAREER PHILOSOPHY
+             HOW I SHOW UP ON A TEAM
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <span class="section-kicker">
+                    As a Teammate
+                </span>
+
+                <h2>
+                    The kind of person I try to be on a team.
+                </h2>
+
+                <p class="section-intro">
+                    Technical knowledge matters, but I've learned that
+                    reliability, communication, curiosity, and a willingness
+                    to help often matter just as much.
+                </p>
+
+
+                <div class="team-values-grid">
+
+                    <div class="team-value">
+
+                        <h3>
+                            Dependable
+                        </h3>
+
+                        <p>
+                            If I say I'm going to take ownership of something,
+                            I want my teammates and customers to know they can
+                            count on me to follow through.
+                        </p>
+
+                    </div>
+
+
+                    <div class="team-value">
+
+                        <h3>
+                            Curious
+                        </h3>
+
+                        <p>
+                            I'm comfortable admitting when I don't know
+                            something. I'd rather ask questions, learn quickly,
+                            and understand the problem than pretend I already
+                            have the answer.
+                        </p>
+
+                    </div>
+
+
+                    <div class="team-value">
+
+                        <h3>
+                            Collaborative
+                        </h3>
+
+                        <p>
+                            The strongest solutions I've worked on came from
+                            customers, configuration, product, technical teams,
+                            and project stakeholders working together.
+                        </p>
+
+                    </div>
+
+
+                    <div class="team-value">
+
+                        <h3>
+                            Improvement Minded
+                        </h3>
+
+                        <p>
+                            Once something works, I naturally start thinking
+                            about how it could work even better — whether that
+                            means simplifying a process, improving
+                            documentation, or changing the configuration.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CONTINUED LEARNING
         ========================================== -->
 
         <section class="section container">
 
-            <h2>How I Approach My Work</h2>
+            <div class="learning-story">
 
-            <div class="cards">
+                <div class="learning-story-content">
 
-                <div class="card">
-                    <h3>Customer Focused</h3>
+                    <span class="section-kicker">
+                        Still Learning
+                    </span>
+
+                    <h2>
+                        I don't want my skill set to stand still.
+                    </h2>
+
                     <p>
-                        Every solution should create measurable value for the customer.
+                        One of my goals is to continue expanding beyond the
+                        platform knowledge I've built through implementation
+                        work.
                     </p>
+
+                    <p>
+                        That's why I've been developing my knowledge of CRM and
+                        Revenue Operations, strengthening my project management
+                        foundation, and continuing to learn front-end
+                        development through HTML, CSS, JavaScript, React, and
+                        personal projects.
+                    </p>
+
+                    <p>
+                        Building this website is part of that process too. I
+                        wanted my portfolio to be more than a template — I
+                        wanted it to be something I could design, build, break,
+                        improve, and continue evolving myself.
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="experience.html#certifications"
+                            class="btn-primary"
+                        >
+                            View Certifications
+                        </a>
+
+                        <a
+                            href="experience.html#workflow-builder"
+                            class="btn-secondary"
+                        >
+                            View Workflow Builder
+                        </a>
+
+                    </div>
+
                 </div>
 
-                <div class="card">
-                    <h3>Process Driven</h3>
-                    <p>
-                        Strong workflows create scalable and repeatable success.
-                    </p>
+
+                <div class="learning-code-card">
+
+                    <div class="code-window-header">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <div class="code-window-content">
+
+                        <p>
+                            <span class="code-keyword">const</span>
+                            nextStep =
+                            <span class="code-string">"keep learning"</span>;
+                        </p>
+
+                        <p>
+                            curiosity++;
+                        </p>
+
+                        <p>
+                            experience +=
+                            <span class="code-string">"new skills"</span>;
+                        </p>
+
+                        <p>
+                            build();
+                        </p>
+
+                        <p>
+                            improve();
+                        </p>
+
+                        <p>
+                            repeat();
+                        </p>
+
+                    </div>
+
                 </div>
 
-                <div class="card">
-                    <h3>Collaborative</h3>
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             PERSONAL PHILOSOPHY
+        ========================================== -->
+
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <div class="personal-philosophy">
+
+                    <span class="quote-mark">
+                        “
+                    </span>
+
+                    <blockquote>
+                        The best technology doesn't feel complicated to the
+                        person using it.
+                    </blockquote>
+
                     <p>
-                        Great implementations happen when teams work together effectively.
+                        That's the idea I keep coming back to whether I'm
+                        configuring a workflow, helping a customer through a
+                        problem, creating training material, or building
+                        something of my own.
                     </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             FINAL CTA
+        ========================================== -->
+
+        <section class="section container">
+
+            <div class="cta-card">
+
+                <span class="section-kicker">
+                    Thanks for Stopping By
+                </span>
+
+                <h2>
+                    Now you know a little more about me.
+                </h2>
+
+                <p>
+                    If you're building a team that values curiosity,
+                    collaboration, thoughtful problem-solving, and strong
+                    customer relationships, I'd enjoy learning more about what
+                    you're working on.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="contact.html"
+                        class="btn-primary"
+                    >
+                        Let's Connect
+                    </a>
+
+                    <a
+                        href="experience.html"
+                        class="btn-secondary"
+                    >
+                        Explore My Work
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/justin-pitlik/"
+                        class="btn-secondary"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        LinkedIn
+                    </a>
+
                 </div>
 
             </div>
@@ -121,6 +613,7 @@
         </section>
 
     </main>
+
 
     <!-- ==========================================
          FOOTER
@@ -142,7 +635,13 @@
 
     </footer>
 
+
+    <!-- ==========================================
+         JAVASCRIPT
+    ========================================== -->
+
     <script src="script.js"></script>
 
 </body>
+
 </html>
