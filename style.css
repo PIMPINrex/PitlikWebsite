@@ -1,25 +1,86 @@
+/*
+ * PITLIK WEBSITE | SHARED STYLESHEET
+ * Author: Justin Pitlik
+ * Scope: Home, Portfolio, About and Contact
+ *
+ * TABLE OF CONTENTS
+ * 01. GLOBAL VARIABLES
+ * 02. DARK MODE VARIABLES
+ * 03. RESET & GLOBAL STYLES
+ * 04. HEADER & NAVIGATION
+ * 05. MOBILE MENU BUTTON
+ * 06. DARK MODE BUTTON
+ * 07. HERO
+ * 08. HERO IMAGE
+ * 09. BUTTONS
+ * 10. GENERAL SECTIONS
+ * 11. CAREER IMPACT
+ * 12. PERSONAL STORY
+ * 13. CARDS
+ * 14. PROFESSIONAL EXPERIENCE
+ * 15. HOW I WORK / PROCESS
+ * 16. CAPABILITIES / SKILLS
+ * 17. LEGACY / OTHER PAGE SKILLS GRID
+ * 18. PORTFOLIO PREVIEW
+ * 19. CASE STUDIES Used on Portfolio Page
+ * 20. PROFESSIONAL RECOMMENDATIONS
+ * 21. FINAL CTA
+ * 22. ABOUT PAGE
+ * 23. CONTACT PAGE
+ * 24. COMPANY SHOWCASE
+ * 25. CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+ * 26. FOOTER
+ * 27. TABLET
+ * 28. MOBILE
+ * 29. SMALL MOBILE
+ * 30. PORTFOLIO HERO
+ * 31. PORTFOLIO CUSTOMER CONTEXT
+ * 32. LARGE CASE STUDIES
+ * 33. FEATURED PERSONAL PROJECT
+ * 34. PORTFOLIO PHILOSOPHY
+ * 35. PORTFOLIO TABLET
+ * 36. PORTFOLIO MOBILE
+ * 37. ABOUT HERO
+ * 38. ABOUT STORY
+ * 39. PERSONAL VALUES
+ * 40. TEAM VALUES
+ * 41. LEARNING STORY
+ * 42. CODE CARD
+ * 43. PERSONAL PHILOSOPHY
+ * 44. ABOUT TABLET
+ * 45. ABOUT MOBILE
+ * 46. CONTACT HERO
+ * 47. CONTACT SNAPSHOT
+ * 48. CONTACT ROLE CARDS
+ * 49. CONTACT VALUE SECTION
+ * 50. CONTACT OPTIONS
+ * 51. FINAL CONTACT NOTE
+ * 52. CONTACT TABLET
+ * 53. CONTACT MOBILE
+ *
+ * Maintenance: preserve rule order to avoid changing the CSS cascade.
+ * Theme colors are centralized in sections 01 and 02.
+ * Page-specific responsive overrides follow their related page styles.
+ */
+
 /* ==========================================
-   GLOBAL VARIABLES
+   01. GLOBAL VARIABLES
+   Default light-theme design tokens shared across all pages.
 ========================================== */
 
+/* Theme tokens: backgrounds, typography, accents, borders, shadows and corner radii. */
 :root {
     --bg: #ffffff;
     --text: #111827;
     --muted: #64748b;
-
     --card: #f8fafc;
     --card-hover: #ffffff;
-
     --primary: #84cc16;
     --primary-dark: #65a30d;
-
     --border: #e5e7eb;
-
     --section-soft: #f8fafc;
-
     --shadow-sm: 0 8px 25px rgba(0, 0, 0, 0.07);
     --shadow-md: 0 15px 40px rgba(0, 0, 0, 0.12);
-
     --radius-sm: 10px;
     --radius-md: 16px;
     --radius-lg: 24px;
@@ -27,46 +88,46 @@
 
 
 /* ==========================================
-   DARK MODE VARIABLES
+   02. DARK MODE VARIABLES
+   Overrides inherited tokens when the dark class is applied.
 ========================================== */
 
+/* Theme override; shared components inherit these values automatically. */
 .dark {
     --bg: #0f172a;
     --text: #f8fafc;
     --muted: #94a3b8;
-
     --card: #1e293b;
     --card-hover: #243247;
-
     --border: #334155;
-
     --section-soft: #111c30;
-
     --shadow-sm: 0 8px 25px rgba(0, 0, 0, 0.18);
     --shadow-md: 0 15px 40px rgba(0, 0, 0, 0.30);
 }
 
 
 /* ==========================================
-   RESET & GLOBAL STYLES
+   03. RESET & GLOBAL STYLES
+   Styles for the reset & global styles component or section.
 ========================================== */
 
+/* Reset browser spacing and include borders and padding in element dimensions. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Enable smooth scrolling for anchor navigation. */
 html {
     scroll-behavior: smooth;
 }
 
+/* Apply shared typography, theme colors and theme-change transitions. */
 body {
     font-family: 'Inter', sans-serif;
-
     background: var(--bg);
     color: var(--text);
-
     transition:
         background 0.3s ease,
         color 0.3s ease;
@@ -80,6 +141,7 @@ a {
     color: inherit;
 }
 
+/* Keep content centered and limit its maximum reading width. */
 .container {
     width: 90%;
     max-width: 1100px;
@@ -88,19 +150,17 @@ a {
 
 
 /* ==========================================
-   HEADER & NAVIGATION
+   04. HEADER & NAVIGATION
+   Styles for the header & navigation component or section.
 ========================================== */
 
+/* Sticky navigation stays above page content while scrolling. */
 header {
     position: sticky;
     top: 0;
-
     z-index: 1000;
-
     background: rgba(255, 255, 255, 0.93);
-
     border-bottom: 1px solid var(--border);
-
     backdrop-filter: blur(12px);
 }
 
@@ -112,18 +172,14 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     min-height: 72px;
 }
 
 .logo {
     color: var(--primary);
-
     text-decoration: none;
-
     font-size: 1.5rem;
     font-weight: 700;
-
     transition:
         transform 0.2s ease,
         color 0.2s ease;
@@ -137,38 +193,28 @@ nav {
 .nav-links {
     display: flex;
     align-items: center;
-
     gap: 28px;
-
     list-style: none;
 }
 
 .nav-links a {
     position: relative;
-
     color: var(--text);
-
     text-decoration: none;
-
     font-size: 0.95rem;
     font-weight: 500;
-
     transition: color 0.2s ease;
 }
 
+/* Animated underline starts at zero width and expands on hover. */
 .nav-links a::after {
     content: "";
-
     position: absolute;
-
     left: 0;
     bottom: -7px;
-
     width: 0;
     height: 2px;
-
     background: var(--primary);
-
     transition: width 0.25s ease;
 }
 
@@ -182,35 +228,31 @@ nav {
 
 
 /* ==========================================
-   MOBILE MENU BUTTON
+   05. MOBILE MENU BUTTON
+   Styles for the mobile menu button component or section.
 ========================================== */
 
+/* Hidden on desktop; displayed by the mobile breakpoint. */
 .menu-toggle {
     display: none;
-
     color: var(--text);
-
     font-size: 1.8rem;
-
     cursor: pointer;
 }
 
 
 /* ==========================================
-   DARK MODE BUTTON
+   06. DARK MODE BUTTON
+   Styles for the dark mode button component or section.
 ========================================== */
 
+/* Theme control styling; JavaScript handles the actual theme change. */
 #themeToggle {
     padding: 5px;
-
     cursor: pointer;
-
     border: none;
-
     background: transparent;
-
     font-size: 1.2rem;
-
     transition: transform 0.2s ease;
 }
 
@@ -220,60 +262,48 @@ nav {
 
 
 /* ==========================================
-   HERO
+   07. HERO
+   Homepage hero; the outer section clips decoration while the inner container constrains content.
 ========================================== */
 
+/* Full-width hero clips decorative overflow at the section boundary. */
 .hero {
     position: relative;
-
     min-height: calc(100vh - 72px);
-
     display: flex;
     align-items: center;
-
     overflow: hidden;
 }
 
+/* Constrain foreground content and keep it above the decorative layer. */
 .hero > .container {
     position: relative;
-
     width: 90%;
     max-width: 1100px;
-
     margin: 0 auto;
-
     z-index: 2;
 }
 
+/* Decorative lime circle positioned outside the right edge. */
 .hero::before {
     content: "";
-
     position: absolute;
-
     width: 420px;
     height: 420px;
-
     right: -180px;
     top: 80px;
-
     background: rgba(132, 204, 22, 0.09);
-
     border-radius: 50%;
-
     filter: blur(5px);
-
     z-index: -1;
 }
 
+/* Two-column hero with a minimum width for the portrait column. */
 .hero-grid {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.75fr);
-
     gap: 70px;
-
     align-items: center;
 }
 
@@ -283,19 +313,12 @@ nav {
 
 .tag {
     display: inline-block;
-
     margin-bottom: 22px;
-
     padding: 8px 14px;
-
     background: rgba(132, 204, 22, 0.14);
-
     color: var(--primary-dark);
-
     border: 1px solid rgba(132, 204, 22, 0.25);
-
     border-radius: 50px;
-
     font-size: 0.9rem;
     font-weight: 600;
 }
@@ -306,150 +329,113 @@ nav {
 
 .hero-eyebrow {
     margin-bottom: 8px !important;
-
     color: var(--primary);
-
     font-size: 1.15rem;
-
     font-weight: 600;
 }
 
 .hero h1 {
     margin-bottom: 22px;
-
     font-size: clamp(2.8rem, 6vw, 4.6rem);
-
     line-height: 1.08;
-
     letter-spacing: -0.04em;
 }
 
 .hero-lead {
     max-width: 680px;
-
     margin-bottom: 18px !important;
-
     color: var(--text);
-
     font-size: 1.15rem;
-
     line-height: 1.8 !important;
 }
 
 .hero-personal {
     max-width: 650px;
-
     margin-bottom: 32px !important;
-
     color: var(--muted);
-
     line-height: 1.8 !important;
 }
 
 
 /* ==========================================
-   HERO IMAGE
+   08. HERO IMAGE
+   Styles for the hero image component or section.
 ========================================== */
 
 .hero-image {
     display: flex;
     flex-direction: column;
     align-items: center;
-
     gap: 16px;
 }
 
 .hero-image-frame {
     position: relative;
-
     width: 100%;
-
     max-width: 310px;
-
     padding: 8px;
-
     background: rgba(132, 204, 22, 0.12);
-
     border: 1px solid rgba(132, 204, 22, 0.4);
-
     border-radius: 28px;
 }
 
+/* Decorative corner accent behind the portrait frame. */
 .hero-image-frame::after {
     content: "";
-
     position: absolute;
-
     right: -12px;
     bottom: -12px;
-
     width: 80px;
     height: 80px;
-
     border-right: 3px solid var(--primary);
     border-bottom: 3px solid var(--primary);
-
     border-radius: 0 0 24px 0;
-
     z-index: -1;
 }
 
+/* Square portrait crop without distorting the source image. */
 .hero-image img {
     width: 100%;
-
     aspect-ratio: 1 / 1;
-
     display: block;
-
     object-fit: cover;
-
     border-radius: 20px;
-
     box-shadow: var(--shadow-md);
 }
 
 .hero-image-note {
     max-width: 280px;
-
     color: var(--muted);
-
     font-size: 0.8rem;
-
     line-height: 1.5;
-
     text-align: center;
 }
 
 
 /* ==========================================
-   BUTTONS
+   09. BUTTONS
+   Styles for the buttons component or section.
 ========================================== */
 
+/* Shared action group; wraps on desktop and stacks on mobile. */
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
-
     gap: 14px;
 }
 
+/* Shared button sizing, alignment and transition behavior. */
 .btn-primary,
 .btn-secondary {
     display: inline-flex;
-
     justify-content: center;
     align-items: center;
-
     min-height: 46px;
-
     padding: 12px 21px;
-
     border-radius: 9px;
-
     text-decoration: none;
-
     font-size: 0.95rem;
     font-weight: 600;
-
     transition:
         transform 0.25s ease,
         box-shadow 0.25s ease,
@@ -460,41 +446,33 @@ nav {
 
 .btn-primary {
     background: var(--primary);
-
     color: #ffffff;
-
     border: 2px solid var(--primary);
 }
 
 .btn-primary:hover {
     transform: translateY(-3px);
-
     background: var(--primary-dark);
-
     border-color: var(--primary-dark);
-
     box-shadow: 0 10px 25px rgba(132, 204, 22, 0.28);
 }
 
 .btn-secondary {
     background: transparent;
-
     color: var(--text);
-
     border: 2px solid var(--border);
 }
 
 .btn-secondary:hover {
     transform: translateY(-3px);
-
     color: var(--primary);
-
     border-color: var(--primary);
 }
 
 
 /* ==========================================
-   GENERAL SECTIONS
+   10. GENERAL SECTIONS
+   Styles for the general sections component or section.
 ========================================== */
 
 .section {
@@ -507,40 +485,27 @@ nav {
 
 .section-kicker {
     display: block;
-
     margin-bottom: 10px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
-
     text-transform: uppercase;
-
     letter-spacing: 0.14em;
 }
 
 .section h2 {
     max-width: 760px;
-
     margin-bottom: 20px;
-
     font-size: clamp(2rem, 4vw, 2.8rem);
-
     line-height: 1.2;
-
     letter-spacing: -0.025em;
 }
 
 .section-intro {
     max-width: 800px;
-
     margin-bottom: 40px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.8;
 }
 
@@ -550,13 +515,9 @@ nav {
 
 .text-link {
     display: inline-block;
-
     margin-top: 10px;
-
     color: var(--primary);
-
     text-decoration: none;
-
     font-weight: 600;
 }
 
@@ -566,28 +527,22 @@ nav {
 
 
 /* ==========================================
-   CAREER IMPACT
+   11. CAREER IMPACT
+   Styles for the career impact component or section.
 ========================================== */
 
 .impact-grid {
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 18px;
 }
 
 .impact-card {
     padding: 28px 22px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     box-shadow: var(--shadow-sm);
-
     transition:
         transform 0.25s ease,
         border-color 0.25s ease;
@@ -595,124 +550,95 @@ nav {
 
 .impact-card:hover {
     transform: translateY(-5px);
-
     border-color: var(--primary);
 }
 
 .impact-number {
     display: block;
-
     margin-bottom: 8px;
-
     color: var(--primary);
-
     font-size: 2.5rem;
     font-weight: 700;
-
     letter-spacing: -0.04em;
 }
 
 .impact-label {
     color: var(--muted);
-
     font-size: 0.92rem;
-
     line-height: 1.5;
 }
 
 
 /* ==========================================
-   PERSONAL STORY
+   12. PERSONAL STORY
+   Styles for the personal story component or section.
 ========================================== */
 
 .story-grid {
     display: grid;
-
     grid-template-columns: 1.3fr 0.7fr;
-
     gap: 65px;
-
     align-items: center;
 }
 
 .story-copy p {
     max-width: 720px;
-
     margin-bottom: 20px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.9;
 }
 
 .story-card {
     position: relative;
-
     padding: 35px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
     border-top: 4px solid var(--primary);
-
     border-radius: var(--radius-md);
-
     box-shadow: var(--shadow-sm);
 }
 
 .story-card-label {
     display: block;
-
     margin-bottom: 20px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
-
     text-transform: uppercase;
     letter-spacing: 0.12em;
 }
 
 .story-card blockquote {
     margin-bottom: 22px;
-
     font-size: 1.4rem;
     font-weight: 600;
-
     line-height: 1.5;
 }
 
 .story-card p {
     color: var(--muted);
-
     line-height: 1.8;
 }
 
 
 /* ==========================================
-   CARDS
+   13. CARDS
+   Styles for the cards component or section.
 ========================================== */
 
+/* Auto-fitting card grid adapts to available width. */
 .cards {
     display: grid;
-
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-
     gap: 22px;
 }
 
 .card {
     padding: 28px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.25s ease,
         box-shadow 0.25s ease,
@@ -721,9 +647,7 @@ nav {
 
 .card:hover {
     transform: translateY(-6px);
-
     border-color: rgba(132, 204, 22, 0.45);
-
     box-shadow: var(--shadow-md);
 }
 
@@ -733,123 +657,92 @@ nav {
 
 
 /* ==========================================
-   PROFESSIONAL EXPERIENCE
+   14. PROFESSIONAL EXPERIENCE
+   Styles for the professional experience component or section.
 ========================================== */
 
 .experience-card {
     padding: 35px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-lg);
-
     box-shadow: var(--shadow-sm);
 }
 
 .experience-header {
     display: flex;
-
     justify-content: space-between;
     align-items: flex-start;
-
     gap: 30px;
-
     margin-bottom: 22px;
 }
 
 .experience-header h3 {
     margin-bottom: 6px;
-
     font-size: 1.75rem;
 }
 
 .experience-header h4 {
     color: var(--primary);
-
     font-weight: 500;
 }
 
 .experience-date {
     flex-shrink: 0;
-
     padding: 8px 14px;
-
     background: rgba(132, 204, 22, 0.12);
-
     color: var(--primary);
-
     border-radius: 25px;
-
     font-size: 0.9rem;
     font-weight: 600;
 }
 
 .experience-summary {
     margin-bottom: 30px;
-
     color: var(--muted);
-
     line-height: 1.8;
 }
 
 .experience-highlights {
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     gap: 16px;
 }
 
 .highlight {
     padding: 18px;
-
     background: rgba(132, 204, 22, 0.06);
-
     border-left: 4px solid var(--primary);
-
     border-radius: 8px;
-
     line-height: 1.7;
 }
 
 .highlight-title {
     display: block;
-
     margin-bottom: 7px;
-
     color: var(--primary);
-
     font-weight: 700;
 }
 
 
 /* ==========================================
-   HOW I WORK / PROCESS
+   15. HOW I WORK / PROCESS
+   Styles for the how i work / process component or section.
 ========================================== */
 
 .process-grid {
     display: grid;
-
     grid-template-columns: repeat(5, 1fr);
-
     gap: 16px;
-
     margin-top: 40px;
 }
 
 .process-step {
     position: relative;
-
     padding: 24px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.25s ease,
         border-color 0.25s ease;
@@ -857,172 +750,137 @@ nav {
 
 .process-step:hover {
     transform: translateY(-5px);
-
     border-color: var(--primary);
 }
 
 .process-number {
     display: block;
-
     margin-bottom: 18px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
-
     letter-spacing: 0.1em;
 }
 
 .process-step h3 {
     margin-bottom: 12px;
-
     font-size: 1.15rem;
 }
 
 .process-step p {
     color: var(--muted);
-
     font-size: 0.9rem;
-
     line-height: 1.7;
 }
 
 
 /* ==========================================
-   CAPABILITIES / SKILLS
+   16. CAPABILITIES / SKILLS
+   Styles for the capabilities / skills component or section.
 ========================================== */
 
 .capabilities-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
 }
 
 .capability-card {
     padding: 30px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     box-shadow: var(--shadow-sm);
 }
 
 .capability-number {
     display: block;
-
     margin-bottom: 10px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
 }
 
 .capability-card h3 {
     margin-bottom: 22px;
-
     font-size: 1.4rem;
 }
 
 .capability-list {
     display: flex;
     flex-wrap: wrap;
-
     gap: 9px;
 }
 
 .capability-list span,
 .skills-grid span {
     padding: 8px 12px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: 30px;
-
     font-size: 0.85rem;
 }
 
 
 /* ==========================================
-   LEGACY / OTHER PAGE SKILLS GRID
+   17. LEGACY / OTHER PAGE SKILLS GRID
+   Retained for compatibility; verify HTML usage before removing.
 ========================================== */
 
 .skills-grid {
     display: flex;
-
     flex-wrap: wrap;
-
     gap: 15px;
 }
 
 
 /* ==========================================
-   PORTFOLIO PREVIEW
+   18. PORTFOLIO PREVIEW
+   Styles for the portfolio preview component or section.
 ========================================== */
 
 .case-preview {
     position: relative;
-
     padding-top: 34px;
 }
 
 .case-preview-label {
     display: inline-block;
-
     margin-bottom: 17px;
-
     padding: 6px 10px;
-
     background: rgba(132, 204, 22, 0.12);
-
     color: var(--primary);
-
     border-radius: 20px;
-
     font-size: 0.75rem;
     font-weight: 700;
-
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
 
 .case-preview p {
     color: var(--muted);
-
     line-height: 1.75;
 }
 
 
 /* ==========================================
-   CASE STUDIES
-   Used on Portfolio Page
+   19. CASE STUDIES Used on Portfolio Page
+   Styles for the case studies used on portfolio page component or section.
 ========================================== */
 
 .case-study {
     height: 100%;
-
     padding: 30px;
 }
 
 .case-study h3 {
     margin-bottom: 25px;
-
     color: var(--primary);
-
     font-size: 1.4rem;
 }
 
 .case-study:hover {
     transform: translateY(-6px);
-
     transition: all 0.3s ease;
 }
 
@@ -1036,15 +894,10 @@ nav {
 
 .case-item strong {
     display: block;
-
     margin-bottom: 8px;
-
     color: var(--primary);
-
     font-size: 0.95rem;
-
     text-transform: uppercase;
-
     letter-spacing: 1px;
 }
 
@@ -1054,44 +907,32 @@ nav {
 
 
 /* ==========================================
-   PROFESSIONAL RECOMMENDATIONS
+   20. PROFESSIONAL RECOMMENDATIONS
+   Styles for the professional recommendations component or section.
 ========================================== */
 
 .recommendations-intro {
     max-width: 800px;
-
     margin-bottom: 38px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.8;
 }
 
 .recommendations-grid {
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     gap: 24px;
 }
 
 .recommendation-card {
     display: flex;
-
     flex-direction: column;
-
     position: relative;
-
     padding: 34px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease,
@@ -1100,52 +941,40 @@ nav {
 
 .recommendation-card:hover {
     transform: translateY(-6px);
-
     border-color: var(--primary);
-
     box-shadow: var(--shadow-md);
 }
 
 .quote-mark {
     height: 45px;
-
     margin-bottom: 18px;
-
     color: var(--primary);
-
     font-size: 4rem;
     font-weight: 700;
-
     line-height: 0.9;
 }
 
+/* Flexible quote area helps align author details across cards. */
 .recommendation-text {
     flex: 1;
-
     margin-bottom: 28px;
-
     color: var(--text);
-
     line-height: 1.8;
 }
 
 .recommendation-author {
     padding-top: 18px;
-
     border-top: 1px solid var(--border);
 }
 
 .recommendation-author strong {
     display: block;
-
     margin-bottom: 5px;
-
     color: var(--primary);
 }
 
 .recommendation-author span {
     color: var(--muted);
-
     font-size: 0.88rem;
 }
 
@@ -1155,38 +984,29 @@ nav {
 
 
 /* ==========================================
-   FINAL CTA
+   21. FINAL CTA
+   Styles for the final cta component or section.
 ========================================== */
 
 .cta-card {
     position: relative;
-
     overflow: hidden;
-
     padding: 55px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-lg);
-
     box-shadow: var(--shadow-sm);
 }
 
+/* Decorative circle clipped by the CTA card. */
 .cta-card::after {
     content: "";
-
     position: absolute;
-
     width: 250px;
     height: 250px;
-
     right: -100px;
     bottom: -130px;
-
     background: rgba(132, 204, 22, 0.10);
-
     border-radius: 50%;
 }
 
@@ -1196,48 +1016,36 @@ nav {
 
 .cta-card p {
     position: relative;
-
     z-index: 1;
-
     max-width: 780px;
-
     margin-bottom: 28px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.8;
 }
 
 .cta-card .hero-buttons {
     position: relative;
-
     z-index: 2;
 }
 
 
 /* ==========================================
-   ABOUT PAGE
+   22. ABOUT PAGE
+   Earlier About layout selectors retained for compatibility.
 ========================================== */
 
 .about-page-container {
     display: flex;
-
     gap: 50px;
-
     align-items: flex-start;
-
     margin-top: 40px;
 }
 
 .about-page-image img {
     width: 300px;
-
     border: 4px solid var(--primary);
-
     border-radius: 20px;
-
     box-shadow: var(--shadow-md);
 }
 
@@ -1247,46 +1055,35 @@ nav {
 
 .about-page-content p {
     margin-bottom: 25px;
-
     font-size: 1.1rem;
-
     line-height: 1.9;
 }
 
 
 /* ==========================================
-   CONTACT PAGE
+   23. CONTACT PAGE
+   Earlier Contact layout selectors retained for compatibility.
 ========================================== */
 
 .contact-page h1 {
     margin: 20px 0;
-
     font-size: 3rem;
 }
 
 .contact-intro {
     max-width: 850px;
-
     margin-bottom: 35px;
-
     color: var(--muted);
-
     font-size: 1.1rem;
-
     line-height: 1.8;
 }
 
 .contact-card {
     max-width: 700px;
-
     margin-bottom: 30px;
-
     padding: 30px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
 }
 
@@ -1304,21 +1101,15 @@ nav {
 
 .contact-item strong {
     display: block;
-
     margin-bottom: 6px;
-
     color: var(--primary);
-
     font-size: 0.85rem;
-
     text-transform: uppercase;
-
     letter-spacing: 1px;
 }
 
 .contact-item a {
     color: var(--text);
-
     text-decoration: none;
 }
 
@@ -1328,13 +1119,13 @@ nav {
 
 .opportunities-text {
     margin-bottom: 30px;
-
     line-height: 1.8;
 }
 
 
 /* ==========================================
-   COMPANY SHOWCASE
+   24. COMPANY SHOWCASE
+   Scrolling logo strip; the animation assumes a repeated logo sequence.
 ========================================== */
 
 .company-showcase {
@@ -1347,56 +1138,43 @@ nav {
 
 .company-slider {
     width: 100%;
-
     overflow: hidden;
-
     padding: 25px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
 }
 
+/* Continuous horizontal logo animation. */
 .slides {
     display: flex;
-
     align-items: center;
-
     width: max-content;
-
     animation: marquee 45s linear infinite;
 }
 
 .slides img {
     width: auto;
-
     height: 80px;
-
     margin-right: 40px;
-
     object-fit: contain;
-
     filter: grayscale(100%);
-
     opacity: 0.8;
-
     transition: all 0.3s ease;
 }
 
 .slides img:hover {
     filter: grayscale(0%);
-
     opacity: 1;
-
     transform: scale(1.05);
 }
 
+/* Pause the marquee while a visitor inspects the logos. */
 .slides:hover {
     animation-play-state: paused;
 }
 
+/* Translate half the repeated strip to create a seamless loop when logos are duplicated. */
 @keyframes marquee {
 
     from {
@@ -1409,52 +1187,40 @@ nav {
 
 }
 
+/* General project image style retained for existing markup. */
 .project-image {
     width: 100%;
-
     height: auto;
-
     display: block;
-
     object-fit: cover;
-
     border: 1px solid var(--border);
-
     border-radius: 12px;
 }
 
 
 /* ==========================================
-   CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+   25. CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+   Styles for the certifications & professional development component or section.
 ========================================== */
 
 .certifications-intro {
     max-width: 750px;
-
     margin-bottom: 35px;
-
     color: var(--muted);
-
     line-height: 1.8;
 }
 
 .certifications-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 25px;
 }
 
 .certification-card {
     padding: 30px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.3s ease,
         border-color 0.3s ease,
@@ -1463,67 +1229,48 @@ nav {
 
 .certification-card:hover {
     transform: translateY(-6px);
-
     border-color: var(--primary);
-
     box-shadow: var(--shadow-md);
 }
 
 .certification-badge {
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     width: 45px;
     height: 45px;
-
     margin-bottom: 20px;
-
     background: rgba(132, 204, 22, 0.15);
-
     color: var(--primary);
-
     border-radius: 50%;
-
     font-size: 1.3rem;
     font-weight: 700;
 }
 
 .certification-provider {
     display: block;
-
     margin-bottom: 8px;
-
     color: var(--primary);
-
     font-size: 0.85rem;
     font-weight: 700;
-
     text-transform: uppercase;
-
     letter-spacing: 1px;
 }
 
 .certification-card h3 {
     margin-bottom: 15px;
-
     font-size: 1.3rem;
 }
 
 .certification-card p {
     margin-bottom: 20px;
-
     color: var(--muted);
-
     line-height: 1.7;
 }
 
 .certification-link {
     color: var(--primary);
-
     text-decoration: none;
-
     font-weight: 600;
 }
 
@@ -1533,72 +1280,69 @@ nav {
 
 .in-progress {
     display: inline-block;
-
     padding: 7px 12px;
-
     background: rgba(132, 204, 22, 0.15);
-
     color: var(--primary);
-
     border-radius: 20px;
-
     font-size: 0.85rem;
     font-weight: 600;
 }
 
 
 /* ==========================================
-   FOOTER
+   26. FOOTER
+   Styles for the footer component or section.
 ========================================== */
 
 footer {
     padding: 40px 0;
-
     border-top: 1px solid var(--border);
 }
 
 .footer-content {
     display: flex;
-
     justify-content: space-between;
     align-items: center;
-
     gap: 20px;
-
     color: var(--muted);
-
     font-size: 0.85rem;
 }
 
+/* Prevent the version label from wrapping. */
 .footer-version {
     white-space: nowrap;
 }
 
 
 /* ==========================================
-   TABLET
+   27. TABLET
+   Shared layout overrides at viewport widths of 950px or less.
 ========================================== */
 
 @media (max-width: 950px) {
 
+    /* Responsive override: hero grid */
     .hero-grid {
         grid-template-columns: 1fr 300px;
-
         gap: 40px;
     }
 
+    /* Responsive override: impact grid */
     .impact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Responsive override: process grid */
     .process-grid {
         grid-template-columns: repeat(3, 1fr);
     }
 
+    /* Responsive override: capabilities grid */
     .capabilities-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: certifications grid */
     .certifications-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1607,11 +1351,13 @@ footer {
 
 
 /* ==========================================
-   MOBILE
+   28. MOBILE
+   Shared layout overrides at viewport widths of 768px or less.
 ========================================== */
 
 @media (max-width: 768px) {
 
+    /* Responsive override: section */
     .section {
         padding: 75px 0;
     }
@@ -1619,43 +1365,32 @@ footer {
 
     /* Navigation */
 
+    /* Responsive override: menu toggle */
     .menu-toggle {
         display: block;
     }
 
+    /* Responsive override: nav links */
     .nav-links {
         display: none;
-
         position: absolute;
-
         top: 72px;
         left: 50%;
-
         z-index: 1000;
-
         width: min(90%, 280px);
-
         padding: 20px;
-
         flex-direction: column;
-
         align-items: center;
-
         gap: 18px;
-
         background: var(--card);
-
         border: 1px solid var(--border);
-
         border-radius: var(--radius-sm);
-
         box-shadow: var(--shadow-md);
-
         text-align: center;
-
         transform: translateX(-50%);
     }
 
+    /* Responsive override: nav links.active */
     .nav-links.active {
         display: flex;
     }
@@ -1663,41 +1398,46 @@ footer {
 
     /* Hero */
 
+    /* Responsive override: hero */
     .hero {
         min-height: auto;
-
         padding: 70px 0;
     }
 
+    /* Responsive override: hero grid */
     .hero-grid {
         grid-template-columns: 1fr;
-
         gap: 45px;
     }
 
+    /* Responsive override: hero content */
     .hero-content {
         order: 2;
     }
 
+    /* Responsive override: hero image */
     .hero-image {
         order: 1;
     }
 
+    /* Responsive override: hero image frame */
     .hero-image-frame {
         max-width: 220px;
     }
 
+    /* Responsive override: hero image note */
     .hero-image-note {
         display: none;
     }
 
+    /* Responsive override: hero h1 */
     .hero h1 {
         font-size: 2.8rem;
     }
 
+    /* Responsive override: hero buttons */
     .hero-buttons {
         flex-direction: column;
-
         align-items: stretch;
     }
 
@@ -1709,6 +1449,7 @@ footer {
 
     /* Impact */
 
+    /* Responsive override: impact grid */
     .impact-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1716,21 +1457,22 @@ footer {
 
     /* Story */
 
+    /* Responsive override: story grid */
     .story-grid {
         grid-template-columns: 1fr;
-
         gap: 35px;
     }
 
 
     /* Experience */
 
+    /* Responsive override: experience header */
     .experience-header {
         flex-direction: column;
-
         gap: 15px;
     }
 
+    /* Responsive override: experience highlights */
     .experience-highlights {
         grid-template-columns: 1fr;
     }
@@ -1738,6 +1480,7 @@ footer {
 
     /* Process */
 
+    /* Responsive override: process grid */
     .process-grid {
         grid-template-columns: 1fr;
     }
@@ -1745,10 +1488,12 @@ footer {
 
     /* Recommendations */
 
+    /* Responsive override: recommendations grid */
     .recommendations-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: recommendation card */
     .recommendation-card {
         padding: 26px;
     }
@@ -1756,6 +1501,7 @@ footer {
 
     /* CTA */
 
+    /* Responsive override: cta card */
     .cta-card {
         padding: 35px 25px;
     }
@@ -1763,14 +1509,17 @@ footer {
 
     /* About */
 
+    /* Responsive override: about page container */
     .about-page-container {
         flex-direction: column;
     }
 
+    /* Responsive override: about page image */
     .about-page-image {
         margin: 0 auto;
     }
 
+    /* Responsive override: about page image img */
     .about-page-image img {
         width: 220px;
     }
@@ -1778,6 +1527,7 @@ footer {
 
     /* Certifications */
 
+    /* Responsive override: certifications grid */
     .certifications-grid {
         grid-template-columns: 1fr;
     }
@@ -1785,9 +1535,9 @@ footer {
 
     /* Footer */
 
+    /* Responsive override: footer content */
     .footer-content {
         flex-direction: column;
-
         text-align: center;
     }
 
@@ -1795,27 +1545,33 @@ footer {
 
 
 /* ==========================================
-   SMALL MOBILE
+   29. SMALL MOBILE
+   Additional compact-screen overrides at 480px or less.
 ========================================== */
 
 @media (max-width: 480px) {
 
+    /* Responsive override: container */
     .container {
         width: 92%;
     }
 
+    /* Responsive override: impact grid */
     .impact-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: impact number */
     .impact-number {
         font-size: 2.2rem;
     }
 
+    /* Responsive override: experience card */
     .experience-card {
         padding: 24px;
     }
 
+    /* Responsive override: story card */
     .story-card {
         padding: 25px;
     }
@@ -1823,47 +1579,37 @@ footer {
 }
 
 /* ==========================================
-   PORTFOLIO HERO
+   30. PORTFOLIO HERO
+   Styles for the portfolio hero component or section.
 ========================================== */
 
 .portfolio-hero {
     position: relative;
-
     min-height: calc(85vh - 72px);
-
     display: flex;
     align-items: center;
-
     padding: 80px 0;
-
     overflow: hidden;
 }
 
 /* Keep actual content constrained */
 .portfolio-hero > .container {
     position: relative;
-
     z-index: 2;
 }
 
 /* Decorative Background */
+/* Decorative background circle behind constrained portfolio content. */
 .portfolio-hero::after {
     content: "";
-
     position: absolute;
-
     width: 500px;
     height: 500px;
-
     right: -150px;
     top: 60px;
-
     background: rgba(132, 204, 22, 0.08);
-
     border-radius: 50%;
-
     filter: blur(5px);
-
     z-index: 0;
 }
 
@@ -1873,101 +1619,75 @@ footer {
 
 .portfolio-hero h1 {
     max-width: 900px;
-
     margin-bottom: 25px;
-
     font-size: clamp(2.8rem, 6vw, 4.5rem);
-
     line-height: 1.1;
-
     letter-spacing: -0.04em;
 }
 
 .portfolio-lead {
     max-width: 780px;
-
     margin-bottom: 17px;
-
     color: var(--text);
-
     font-size: 1.15rem;
-
     line-height: 1.8;
 }
 
 .portfolio-personal {
     max-width: 760px;
-
     margin-bottom: 32px;
-
     color: var(--muted);
-
     line-height: 1.8;
 }
 
 
 /* ==========================================
-   PORTFOLIO CUSTOMER CONTEXT
+   31. PORTFOLIO CUSTOMER CONTEXT
+   Styles for the portfolio customer context component or section.
 ========================================== */
 
 .portfolio-context-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 20px;
-
     margin-top: 35px;
 }
 
 .portfolio-context-card {
     padding: 24px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
 }
 
 .portfolio-context-card p {
     margin-top: 5px;
-
     color: var(--muted);
-
     font-size: 0.92rem;
-
     line-height: 1.6;
 }
 
 
 /* ==========================================
-   LARGE CASE STUDIES
+   32. LARGE CASE STUDIES
+   Styles for the large case studies component or section.
 ========================================== */
 
 .case-studies-grid {
     display: grid;
-
     gap: 26px;
 }
 
+/* Desktop case study layout: number, heading and detailed content. */
 .case-study-large {
     display: grid;
-
     grid-template-columns: 75px 0.8fr 1.5fr;
-
     gap: 30px;
-
     align-items: start;
-
     padding: 35px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-lg);
-
     transition:
         transform 0.3s ease,
         border-color 0.3s ease,
@@ -1976,53 +1696,38 @@ footer {
 
 .case-study-large:hover {
     transform: translateY(-4px);
-
     border-color: rgba(132, 204, 22, 0.45);
-
     box-shadow: var(--shadow-md);
 }
 
 .case-study-number {
     color: var(--primary);
-
     font-size: 1.8rem;
     font-weight: 700;
-
     letter-spacing: -0.04em;
 }
 
 .case-study-heading h3 {
     margin-top: 10px;
-
     font-size: 1.5rem;
-
     line-height: 1.3;
 }
 
 .case-category {
     display: inline-block;
-
     padding: 6px 10px;
-
     background: rgba(132, 204, 22, 0.12);
-
     color: var(--primary);
-
     border-radius: 20px;
-
     font-size: 0.72rem;
     font-weight: 700;
-
     text-transform: uppercase;
-
     letter-spacing: 0.07em;
 }
 
 .case-study-content {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 20px;
 }
 
@@ -2032,50 +1737,39 @@ footer {
 
 .case-study-large .case-item p {
     color: var(--muted);
-
     font-size: 0.92rem;
-
     line-height: 1.7;
 }
 
 
 /* ==========================================
-   FEATURED PERSONAL PROJECT
+   33. FEATURED PERSONAL PROJECT
+   Portfolio project card, legacy single-image layout, screenshot gallery and project details.
 ========================================== */
 
+/* Two-column project card; text stays top-aligned while the gallery centers itself. */
 .featured-project {
     display: grid;
-
-    grid-template-columns: 1.05fr 0.95fr;
-
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
     gap: 45px;
-
-    align-items: center;
-
+    align-items: start;
     padding: 35px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-lg);
-
     box-shadow: var(--shadow-sm);
 }
 
+/* Legacy single-image wrapper retained for compatibility. */
 .featured-project-image {
     overflow: hidden;
-
     border-radius: 16px;
 }
 
 .featured-project-image img {
     width: 100%;
-
     display: block;
-
     border-radius: 16px;
-
     transition: transform 0.4s ease;
 }
 
@@ -2083,102 +1777,197 @@ footer {
     transform: scale(1.02);
 }
 
+/* Screenshot gallery */
+/* Stack both screenshots and vertically center the gallery within the grid row. */
+.featured-project-gallery {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    gap: 25px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Reset default figure spacing. */
+.project-screenshot {
+    margin: 0;
+}
+
+/* Clickable full-size image link with clipped hover zoom. */
+.project-screenshot a {
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    cursor: zoom-in;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Preserve the screenshot aspect ratio at every column width. */
+.project-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.35s ease;
+}
+
+/* Provide visual feedback for pointer and keyboard interaction. */
+.project-screenshot a:hover,
+/* Visible keyboard focus ring for screenshot links. */
+.project-screenshot a:focus-visible {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-md);
+}
+
+.project-screenshot a:hover img {
+    transform: scale(1.03);
+}
+
+.project-screenshot a:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+/* Align the screenshot number and descriptive caption. */
+.project-screenshot figcaption {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.project-screenshot figcaption span {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+/* Project version badge */
+/* Compact version label using the light-theme accent. */
+.project-version {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 20px;
+    background: rgba(132, 204, 22, 0.10);
+    color: var(--primary-dark);
+    border: 1px solid rgba(132, 204, 22, 0.25);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Use the brighter accent in dark mode. */
+.dark .project-version,
+.dark .project-screenshot figcaption span {
+    color: var(--primary);
+}
+
+/* Allow the text column to shrink without overflowing the grid. */
+.featured-project-content {
+    min-width: 0;
+}
+
+/* Disable screenshot transitions and zoom for reduced-motion users; scoped to project imagery. */
+@media (prefers-reduced-motion: reduce) {
+    .project-screenshot a,
+    .project-screenshot img,
+    .featured-project-image img {
+        transition: none;
+    }
+
+    .project-screenshot a:hover img,
+    .featured-project:hover .featured-project-image img {
+        transform: none;
+    }
+}
+
 .featured-project-content h3 {
     margin: 14px 0 18px;
-
     font-size: 2rem;
 }
 
 .featured-project-content > p {
     margin-bottom: 18px;
-
     color: var(--muted);
-
     line-height: 1.8;
 }
 
+/* Highlighted feature and accomplishment list. */
 .project-learning {
     margin: 25px 0;
-
     padding: 20px;
-
     background: rgba(132, 204, 22, 0.07);
-
     border-left: 4px solid var(--primary);
-
     border-radius: 8px;
 }
 
 .project-learning > span {
     display: block;
-
     margin-bottom: 12px;
-
     color: var(--primary);
-
     font-weight: 700;
 }
 
 .project-learning ul {
     padding-left: 20px;
-
     color: var(--muted);
 }
 
 .project-learning li {
     margin-bottom: 7px;
-
     line-height: 1.5;
 }
 
+/* Override the generic project paragraph color and spacing. */
 .project-tech {
     margin-bottom: 25px !important;
-
     color: var(--text) !important;
 }
 
 
 /* ==========================================
-   PORTFOLIO PHILOSOPHY
+   34. PORTFOLIO PHILOSOPHY
+   Styles for the portfolio philosophy component or section.
 ========================================== */
 
 .portfolio-philosophy {
     display: grid;
-
     grid-template-columns: 0.9fr 1.1fr;
-
     gap: 70px;
-
     align-items: start;
 }
 
 .portfolio-philosophy-copy p {
     margin-bottom: 20px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.9;
 }
 
 
 /* ==========================================
-   PORTFOLIO TABLET
+   35. PORTFOLIO TABLET
+   Page-specific tablet layout overrides; see the media query for its exact breakpoint.
 ========================================== */
 
 @media (max-width: 1000px) {
 
+    /* Responsive override: case study large */
     .case-study-large {
         grid-template-columns: 60px 1fr;
     }
 
+    /* Responsive override: case study content */
     .case-study-content {
         grid-column: 2;
-
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: featured project */
     .featured-project {
         grid-template-columns: 1fr;
     }
@@ -2187,126 +1976,119 @@ footer {
 
 
 /* ==========================================
-   PORTFOLIO MOBILE
+   36. PORTFOLIO MOBILE
+   Page-specific layout overrides at 768px or less.
 ========================================== */
 
 @media (max-width: 768px) {
 
+    /* Responsive override: portfolio hero */
     .portfolio-hero {
         min-height: auto;
-
         padding: 75px 0;
     }
 
+    /* Responsive override: portfolio context grid */
     .portfolio-context-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: case study large */
     .case-study-large {
         grid-template-columns: 1fr;
-
         gap: 15px;
-
         padding: 25px;
     }
 
+    /* Responsive override: case study content */
     .case-study-content {
         grid-column: auto;
-
         margin-top: 10px;
     }
 
+    /* Responsive override: case study number */
     .case-study-number {
         font-size: 1.2rem;
     }
 
+    /* Responsive override: featured project */
     .featured-project {
         padding: 24px;
+        gap: 30px;
     }
 
+    /* Responsive override: featured project gallery */
+    .featured-project-gallery {
+        gap: 20px;
+    }
+
+    /* Responsive override: project screenshot figcaption */
+    .project-screenshot figcaption {
+        font-size: 0.8rem;
+    }
+
+    /* Responsive override: portfolio philosophy */
     .portfolio-philosophy {
         grid-template-columns: 1fr;
-
         gap: 25px;
     }
 
 }
 
 /* ==========================================
-   ABOUT HERO
+   37. ABOUT HERO
+   Styles for the about hero component or section.
 ========================================== */
 
 .about-hero {
     min-height: calc(90vh - 72px);
-
     display: flex;
     align-items: center;
-
     padding: 80px 0;
 }
 
 .about-hero-grid {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: 0.7fr 1.3fr;
-
     gap: 70px;
-
     align-items: center;
 }
 
 .about-hero-image {
     display: flex;
-
     justify-content: center;
 }
 
 .about-photo-frame {
     position: relative;
-
     max-width: 340px;
-
     padding: 8px;
-
     background: rgba(132, 204, 22, 0.12);
-
     border: 1px solid rgba(132, 204, 22, 0.4);
-
     border-radius: 28px;
 }
 
+/* Decorative lower-left corner behind the portrait. */
 .about-photo-frame::before {
     content: "";
-
     position: absolute;
-
     width: 110px;
     height: 110px;
-
     left: -18px;
     bottom: -18px;
-
     border-left: 3px solid var(--primary);
     border-bottom: 3px solid var(--primary);
-
     border-radius: 0 0 0 28px;
-
     z-index: -1;
 }
 
 .about-photo-frame img {
     width: 100%;
-
     display: block;
-
     aspect-ratio: 1 / 1;
-
     object-fit: cover;
-
     border-radius: 20px;
-
     box-shadow: var(--shadow-md);
 }
 
@@ -2316,77 +2098,60 @@ footer {
 
 .about-hero h1 {
     margin-bottom: 25px;
-
     font-size: clamp(2.8rem, 5vw, 4.2rem);
-
     line-height: 1.1;
-
     letter-spacing: -0.04em;
 }
 
 .about-lead {
     margin-bottom: 20px;
-
     font-size: 1.15rem;
-
     line-height: 1.85;
 }
 
 .about-hero-content > p:not(.hero-eyebrow):not(.about-lead) {
     margin-bottom: 30px;
-
     color: var(--muted);
-
     line-height: 1.85;
 }
 
 
 /* ==========================================
-   ABOUT STORY
+   38. ABOUT STORY
+   Styles for the about story component or section.
 ========================================== */
 
 .about-story-grid {
     display: grid;
-
     grid-template-columns: 0.9fr 1.1fr;
-
     gap: 75px;
-
     align-items: start;
 }
 
 .about-story-copy p {
     margin-bottom: 22px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.9;
 }
 
 
 /* ==========================================
-   PERSONAL VALUES
+   39. PERSONAL VALUES
+   Styles for the personal values component or section.
 ========================================== */
 
 .personal-values-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
 }
 
 .personal-value-card {
     padding: 30px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.25s ease,
         border-color 0.25s ease,
@@ -2395,138 +2160,110 @@ footer {
 
 .personal-value-card:hover {
     transform: translateY(-5px);
-
     border-color: var(--primary);
-
     box-shadow: var(--shadow-md);
 }
 
 .personal-value-number {
     display: block;
-
     margin-bottom: 18px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
-
     letter-spacing: 0.1em;
 }
 
 .personal-value-card h3 {
     margin-bottom: 14px;
-
     font-size: 1.25rem;
 }
 
 .personal-value-card p {
     color: var(--muted);
-
     line-height: 1.75;
 }
 
 
 /* ==========================================
-   TEAM VALUES
+   40. TEAM VALUES
+   Styles for the team values component or section.
 ========================================== */
 
 .team-values-grid {
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     gap: 22px;
 }
 
 .team-value {
     padding: 28px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
     border-left: 4px solid var(--primary);
-
     border-radius: var(--radius-md);
 }
 
 .team-value h3 {
     margin-bottom: 12px;
-
     color: var(--primary);
-
     font-size: 1.2rem;
 }
 
 .team-value p {
     color: var(--muted);
-
     line-height: 1.75;
 }
 
 
 /* ==========================================
-   LEARNING STORY
+   41. LEARNING STORY
+   Styles for the learning story component or section.
 ========================================== */
 
 .learning-story {
     display: grid;
-
     grid-template-columns: 1.2fr 0.8fr;
-
     gap: 70px;
-
     align-items: center;
 }
 
 .learning-story-content p {
     margin-bottom: 20px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.9;
 }
 
 
 /* ==========================================
-   CODE CARD
+   42. CODE CARD
+   Decorative code editor illustration; intentionally uses a fixed dark palette.
 ========================================== */
 
 .learning-code-card {
     overflow: hidden;
-
     background: #0b1120;
-
     border: 1px solid #263247;
-
     border-radius: 18px;
-
     box-shadow: var(--shadow-md);
 }
 
 .code-window-header {
     display: flex;
-
     gap: 8px;
-
     padding: 16px 18px;
-
     background: #111827;
-
     border-bottom: 1px solid #263247;
 }
 
 .code-window-header span {
     width: 11px;
     height: 11px;
-
     border-radius: 50%;
-
     background: #475569;
 }
 
+/* Simulated editor window controls use fixed decorative colors. */
 .code-window-header span:nth-child(1) {
     background: #ef4444;
 }
@@ -2541,15 +2278,11 @@ footer {
 
 .code-window-content {
     padding: 32px;
-
     color: #dbeafe;
-
     font-family:
         "Courier New",
         monospace;
-
     font-size: 0.95rem;
-
     line-height: 2;
 }
 
@@ -2567,73 +2300,65 @@ footer {
 
 
 /* ==========================================
-   PERSONAL PHILOSOPHY
+   43. PERSONAL PHILOSOPHY
+   Styles for the personal philosophy component or section.
 ========================================== */
 
 .personal-philosophy {
     max-width: 850px;
-
     margin: 0 auto;
-
     text-align: center;
 }
 
 .personal-philosophy .quote-mark {
     margin-bottom: 15px;
-
     font-size: 5rem;
 }
 
 .personal-philosophy blockquote {
     margin-bottom: 25px;
-
     font-size: clamp(1.8rem, 4vw, 2.8rem);
-
     font-weight: 600;
-
     line-height: 1.4;
-
     letter-spacing: -0.03em;
 }
 
 .personal-philosophy p {
     max-width: 700px;
-
     margin: 0 auto;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.8;
 }
 
 
 /* ==========================================
-   ABOUT TABLET
+   44. ABOUT TABLET
+   Page-specific tablet layout overrides; see the media query for its exact breakpoint.
 ========================================== */
 
 @media (max-width: 950px) {
 
+    /* Responsive override: about hero grid */
     .about-hero-grid {
         grid-template-columns: 280px 1fr;
-
         gap: 45px;
     }
 
+    /* Responsive override: about story grid */
     .about-story-grid {
         grid-template-columns: 1fr;
-
         gap: 30px;
     }
 
+    /* Responsive override: personal values grid */
     .personal-values-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: learning story */
     .learning-story {
         grid-template-columns: 1fr;
-
         gap: 45px;
     }
 
@@ -2641,71 +2366,70 @@ footer {
 
 
 /* ==========================================
-   ABOUT MOBILE
+   45. ABOUT MOBILE
+   Page-specific layout overrides at 768px or less.
 ========================================== */
 
 @media (max-width: 768px) {
 
+    /* Responsive override: about hero */
     .about-hero {
         min-height: auto;
-
         padding: 65px 0;
     }
 
+    /* Responsive override: about hero grid */
     .about-hero-grid {
         grid-template-columns: 1fr;
-
         gap: 40px;
     }
 
+    /* Responsive override: about hero image */
     .about-hero-image {
         order: 1;
     }
 
+    /* Responsive override: about hero content */
     .about-hero-content {
         order: 2;
     }
 
+    /* Responsive override: about photo frame */
     .about-photo-frame {
         max-width: 220px;
     }
 
+    /* Responsive override: team values grid */
     .team-values-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: learning code card */
     .learning-code-card {
         max-width: 500px;
-
         width: 100%;
-
         margin: 0 auto;
     }
 
 }
 
 /* ==========================================
-   CONTACT HERO
+   46. CONTACT HERO
+   Styles for the contact hero component or section.
 ========================================== */
 
 .contact-hero {
     min-height: calc(85vh - 72px);
-
     display: flex;
     align-items: center;
-
     padding: 80px 0;
 }
 
 .contact-hero-grid {
     width: 100%;
-
     display: grid;
-
     grid-template-columns: 1.25fr 0.75fr;
-
     gap: 70px;
-
     align-items: center;
 }
 
@@ -2715,91 +2439,69 @@ footer {
 
 .contact-hero h1 {
     margin-bottom: 25px;
-
     font-size: clamp(2.8rem, 5vw, 4.3rem);
-
     line-height: 1.1;
-
     letter-spacing: -0.04em;
 }
 
 .contact-lead {
     margin-bottom: 18px;
-
     font-size: 1.15rem;
-
     line-height: 1.85;
 }
 
 .contact-personal {
     margin-bottom: 32px;
-
     color: var(--muted);
-
     line-height: 1.85;
 }
 
 
 /* ==========================================
-   CONTACT SNAPSHOT
+   47. CONTACT SNAPSHOT
+   Styles for the contact snapshot component or section.
 ========================================== */
 
 .contact-snapshot {
     padding: 32px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
     border-top: 4px solid var(--primary);
-
     border-radius: var(--radius-md);
-
     box-shadow: var(--shadow-sm);
 }
 
 .contact-snapshot-label {
     display: block;
-
     margin-bottom: 25px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
-
     text-transform: uppercase;
-
     letter-spacing: 0.12em;
 }
 
 .contact-snapshot-item {
     padding: 18px 0;
-
     border-bottom: 1px solid var(--border);
 }
 
 .contact-snapshot-item:last-child {
     padding-bottom: 0;
-
     border-bottom: none;
 }
 
 .contact-snapshot-item strong {
     display: block;
-
     margin-bottom: 6px;
-
     font-size: 0.9rem;
 }
 
 .contact-snapshot-item span,
 .contact-snapshot-item a {
     color: var(--muted);
-
     text-decoration: none;
-
     font-size: 0.92rem;
-
     line-height: 1.5;
 }
 
@@ -2809,26 +2511,21 @@ footer {
 
 
 /* ==========================================
-   CONTACT ROLE CARDS
+   48. CONTACT ROLE CARDS
+   Styles for the contact role cards component or section.
 ========================================== */
 
 .contact-role-grid {
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 20px;
 }
 
 .contact-role-card {
     padding: 28px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     transition:
         transform 0.25s ease,
         border-color 0.25s ease,
@@ -2837,134 +2534,102 @@ footer {
 
 .contact-role-card:hover {
     transform: translateY(-5px);
-
     border-color: var(--primary);
-
     box-shadow: var(--shadow-md);
 }
 
 .contact-role-number {
     display: block;
-
     margin-bottom: 17px;
-
     color: var(--primary);
-
     font-size: 0.8rem;
     font-weight: 700;
 }
 
 .contact-role-card h3 {
     margin-bottom: 12px;
-
     font-size: 1.2rem;
 }
 
 .contact-role-card p {
     color: var(--muted);
-
     font-size: 0.9rem;
-
     line-height: 1.7;
 }
 
 
 /* ==========================================
-   CONTACT VALUE SECTION
+   49. CONTACT VALUE SECTION
+   Styles for the contact value section component or section.
 ========================================== */
 
 .contact-value-grid {
     display: grid;
-
     grid-template-columns: 0.8fr 1.2fr;
-
     gap: 70px;
-
     align-items: start;
 }
 
 .contact-value-list {
     display: grid;
-
     gap: 16px;
 }
 
+/* Two-column value card with a compact icon and flexible copy. */
 .contact-value-item {
     display: grid;
-
     grid-template-columns: 35px 1fr;
-
     gap: 15px;
-
     padding: 22px;
-
     background: var(--card);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
 }
 
 .contact-value-item > span {
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     width: 30px;
     height: 30px;
-
     background: rgba(132, 204, 22, 0.14);
-
     color: var(--primary);
-
     border-radius: 50%;
-
     font-weight: 700;
 }
 
 .contact-value-item h3 {
     margin-bottom: 7px;
-
     font-size: 1.05rem;
 }
 
 .contact-value-item p {
     color: var(--muted);
-
     font-size: 0.9rem;
-
     line-height: 1.7;
 }
 
 
 /* ==========================================
-   CONTACT OPTIONS
+   50. CONTACT OPTIONS
+   Styles for the contact options component or section.
 ========================================== */
 
 .contact-options-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
 }
 
+/* Clickable contact method card. */
 .contact-option-card {
     display: flex;
-
     gap: 20px;
-
     padding: 28px;
-
     background: var(--bg);
-
     border: 1px solid var(--border);
-
     border-radius: var(--radius-md);
-
     text-decoration: none;
-
     transition:
         transform 0.25s ease,
         border-color 0.25s ease,
@@ -2973,127 +2638,102 @@ footer {
 
 .contact-option-card:hover {
     transform: translateY(-6px);
-
     border-color: var(--primary);
-
     box-shadow: var(--shadow-md);
 }
 
 .contact-option-icon {
     flex-shrink: 0;
-
     display: flex;
-
     justify-content: center;
     align-items: center;
-
     width: 45px;
     height: 45px;
-
     background: rgba(132, 204, 22, 0.14);
-
     color: var(--primary);
-
     border-radius: 12px;
-
     font-size: 1rem;
     font-weight: 700;
 }
 
 .contact-option-label {
     display: block;
-
     margin-bottom: 6px;
-
     color: var(--primary);
-
     font-size: 0.72rem;
     font-weight: 700;
-
     text-transform: uppercase;
-
     letter-spacing: 0.1em;
 }
 
 .contact-option-card h3 {
     margin-bottom: 9px;
-
     color: var(--text);
-
     font-size: 1.1rem;
 }
 
 .contact-option-card p {
     margin-bottom: 16px;
-
     color: var(--muted);
-
     font-size: 0.9rem;
-
     line-height: 1.65;
 }
 
 .contact-option-action {
     color: var(--primary);
-
     font-size: 0.88rem;
     font-weight: 600;
 }
 
 
 /* ==========================================
-   FINAL CONTACT NOTE
+   51. FINAL CONTACT NOTE
+   Styles for the final contact note component or section.
 ========================================== */
 
 .contact-note {
     max-width: 850px;
-
     margin: 0 auto;
-
     text-align: center;
 }
 
 .contact-note .quote-mark {
     margin-bottom: 12px;
-
     font-size: 5rem;
 }
 
 .contact-note h2 {
     max-width: 800px;
-
     margin: 0 auto 25px;
 }
 
 .contact-note p {
     max-width: 760px;
-
     margin: 0 auto 18px;
-
     color: var(--muted);
-
     font-size: 1.05rem;
-
     line-height: 1.85;
 }
 
 .contact-note .hero-buttons {
     justify-content: center;
-
     margin-top: 32px;
 }
 
 
 /* ==========================================
-   CONTACT TABLET
+   52. CONTACT TABLET
+   Page-specific tablet layout overrides; see the media query for its exact breakpoint.
 ========================================== */
 
 @media (max-width: 1000px) {
 
+    /* Responsive override: contact role grid */
     .contact-role-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Responsive override: contact options grid */
     .contact-options-grid {
         grid-template-columns: 1fr;
     }
@@ -3102,33 +2742,36 @@ footer {
 
 
 /* ==========================================
-   CONTACT MOBILE
+   53. CONTACT MOBILE
+   Page-specific layout overrides at 768px or less.
 ========================================== */
 
 @media (max-width: 768px) {
 
+    /* Responsive override: contact hero */
     .contact-hero {
         min-height: auto;
-
         padding: 65px 0;
     }
 
+    /* Responsive override: contact hero grid */
     .contact-hero-grid {
         grid-template-columns: 1fr;
-
         gap: 40px;
     }
 
+    /* Responsive override: contact value grid */
     .contact-value-grid {
         grid-template-columns: 1fr;
-
         gap: 35px;
     }
 
+    /* Responsive override: contact role grid */
     .contact-role-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Responsive override: contact note .hero buttons */
     .contact-note .hero-buttons {
         align-items: stretch;
     }
